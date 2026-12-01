@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Google help-centre pages are not openly licensed: kept local only (see references/sources/README.md)
+references/sources/search-console-help/
+references/sources/google-help-other/
+references/sources/index/search-console-help.md
+references/sources/index/google-help-other.md
+references/sources/PENDING.md

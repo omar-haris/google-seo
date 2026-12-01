@@ -1,0 +1,2 @@
+# Business presence
+Claim your Google Business Profile, verify the site in Search Console, claim the knowledge panel, and add Organization markup (logo) and Breadcrumbs. Highlight customer support contacts. For Google News, use Publisher Center. If you hire an SEO: give **read-only** Search Console access for audits; expect them to cite official documentation; avoid anyone promising guarantees or a "special relationship" with Google, or selling link schemes. You're responsible for what your SEO does.

@@ -1,0 +1,20 @@
+# docs-monitor-debug (16 pages)
+
+Paths are under `references/sources/google-search/`.
+
+- Analyze your social and video platform content performance in Search Console — `search/docs/monitor-debug/analyze-social-video-content.md` (~2688)
+- How to Create a Search Console Bubble Chart — `search/docs/monitor-debug/bubble-chart-analysis.md` (~2638)
+- Debug Google Search Traffic Drops — `search/docs/monitor-debug/debugging-search-traffic-drops.md` (~3915)
+- Using Search Console and Google Analytics Data for SEO — `search/docs/monitor-debug/google-analytics-search-console.md` (~5073)
+- Identify Google Search traffic in your web analytics or server logs — `search/docs/monitor-debug/identify-google-search-traffic.md` (~1434)
+- Prevent user-generated spam on your site and platform — `search/docs/monitor-debug/prevent-abuse.md` (~1531)
+- How To Use Search Console — `search/docs/monitor-debug/search-console-start.md` (~1570)
+- Debugging with Google Search Operators — `search/docs/monitor-debug/search-operators.md` (~538)
+- How To Use the Site Search Operator — `search/docs/monitor-debug/search-operators/all-search-site.md` (~708)
+- Google Images Search Operators — `search/docs/monitor-debug/search-operators/image-search.md` (~411)
+- Prevent Abuse on Your Site — `search/docs/monitor-debug/security.md` (~388)
+- Malware and Unwanted Software Overview — `search/docs/monitor-debug/security/malware.md` (~3526)
+- How To Prevent Malware Infection — `search/docs/monitor-debug/security/prevent-malware.md` (~1516)
+- Google Safe Browsing Repeat Offenders Policy — `search/docs/monitor-debug/security/safe-browsing-repeat-offenders.md` (~288)
+- Social Engineering (Phishing and Deceptive Sites) — `search/docs/monitor-debug/security/social-engineering.md` (~2672)
+- Get started with Google Trends — `search/docs/monitor-debug/trends-start.md` (~3184)

@@ -1,0 +1,8 @@
+# Content policies for Google Search (support.google.com/websearch/answer/10622781)
+
+Source: Google Search Central (developers.google.com/search, /crawling, Search Console Help, Search Central Blog), read page by page, Nov 2026.
+
+## Content policies for Google Search (support.google.com/websearch/answer/10622781)
+- Manual removal after case-by-case expert review; site DEMOTION when high volume of policy violations on a site.
+- Overall policies (apply to all web results): CSAM blocked; highly personal information (doxxing, explicit personal images, involuntary fake pornography; ID theft/fraud risk) removable; spam (automated + manual actions); site owner requests; valid legal requests (DMCA, local law e.g. Nazi glorification in Germany, Right to be Forgotten in EU; reported to Lumen, Transparency Report).
+- Search FEATURES policies (panels, carousels, structured-data enhancements, autocomplete, spoken results; not plain web results): advertisements (primarily promotional content; concealed sponsored content); dangerous content (serious immediate harm; self-harm, eating disorders, drug abuse); deceptive practices (impersonation, hidden ownership/purpose, concealed country of origin or government/political affiliation, coordinated inauthentic behavior); harassing content; hateful content; manipulated media; medical content contradicting scientific/medical consensus; sexually explicit content; violent extremist content; violent & gory content; vulgar language & profanity. Feature-specific policies: autocomplete, dictionary boxes, featured snippets, Discover, News, Podcasts, image & video boxes, Knowledge Panels, product listings, structured data / job postings, UGC on Search, Web Stories.

@@ -1,0 +1,22 @@
+# chrome-mwg-css (18 pages)
+
+Paths are under `references/sources/chrome/`.
+
+- animate-to-intrinsic-sizes.md — `docs/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md` (~1668)
+- atrule-support-conditionals.md — `docs/modern-web-guidance/guides/css/atrule-support-conditionals.md` (~1619)
+- calculate-with-intrinsic-sizes.md — `docs/modern-web-guidance/guides/css/calculate-with-intrinsic-sizes.md` (~2895)
+- child-state-based-styling.md — `docs/modern-web-guidance/guides/css/child-state-based-styling.md` (~1413)
+- content-based-styling.md — `docs/modern-web-guidance/guides/css/content-based-styling.md` (~1503)
+- css-layout.md — `docs/modern-web-guidance/guides/css/css-layout.md` (~6347)
+- css.md — `docs/modern-web-guidance/guides/css/css.md` (~3965)
+- design-token-reactivity.md — `docs/modern-web-guidance/guides/css/design-token-reactivity.md` (~1645)
+- dynamic-sibling-styling.md — `docs/modern-web-guidance/guides/css/dynamic-sibling-styling.md` (~1100)
+- fluid-scaling.md — `docs/modern-web-guidance/guides/css/fluid-scaling.md` (~982)
+- individual-transform-properties.md — `docs/modern-web-guidance/guides/css/individual-transform-properties.md` (~1085)
+- overflow-clipping-control.md — `docs/modern-web-guidance/guides/css/overflow-clipping-control.md` (~2276)
+- reduce-style-repetition.md — `docs/modern-web-guidance/guides/css/reduce-style-repetition.md` (~1169)
+- responsive-design.md — `docs/modern-web-guidance/guides/css/responsive-design.md` (~711)
+- selector-atrule-combinations.md — `docs/modern-web-guidance/guides/css/selector-atrule-combinations.md` (~1079)
+- size-aware-styling.md — `docs/modern-web-guidance/guides/css/size-aware-styling.md` (~906)
+- style-parent-with-has.md — `docs/modern-web-guidance/guides/css/style-parent-with-has.md` (~3649)
+- usage-aware-component-variations.md — `docs/modern-web-guidance/guides/css/usage-aware-component-variations.md` (~1494)

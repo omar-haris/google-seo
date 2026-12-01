@@ -1,0 +1,19 @@
+# Myths: things Google says not to focus on
+- **Meta keywords**: ignored. **Keyword stuffing**: spam.
+- **Keywords in the domain or URL**: barely any effect beyond breadcrumbs. There is also an exact-match-domain system that stops domains built to match queries from getting extra credit.
+- **TLD**: matters only for targeting a country, and even then it's a weak signal.
+- **Content length**: there is no minimum or maximum word count.
+- **Subdomains vs subdirectories**: a business decision, not an SEO one.
+- **PageRank**: still part of the core systems, but only one of many signals.
+- **Duplicate content "penalty"**: there isn't one; it's just inefficient. Copying other sites is a different matter.
+- **Heading order or number**: doesn't matter to Search (it does matter for accessibility).
+- **E-E-A-T as a ranking factor**: it isn't one.
+- **AEO/GEO "hacks" for AI search**: none of these are needed for Google.
+  - **llms.txt** and special AI files or markup are ignored by Google Search; they neither help nor harm.
+  - **"Chunking"** content is unnecessary.
+  - Rewriting content just for AI, or chasing every long-tail and fan-out variant, is unnecessary. Building pages for every query variant counts as scaled content abuse.
+  - **Inauthentic "mentions"** don't help.
+  - Structured data is **not required** for AI features, and there is no special AI schema.
+- **Third-party tools** have no access to Google's ranking data. Google doesn't endorse or "approve" any SEO tool or vendor.
+- These are **not used**: `lang` attribute (Google detects language from text), `rel=next/prev`, `noarchive` (the cache is gone), `nocache`, `nositelinkssearchbox` (the feature is gone), `<priority>` and `<changefreq>` in sitemaps, `crawl-delay` in robots.txt, noindex inside robots.txt, geo meta tags (`geo.position`, `distribution`), and the `cache:` operator.
+- **Retired rich results** (no longer shown): FAQ (gone from 7 May 2026), HowTo, practice problems (Jan 2026), sitelinks search box (Nov 2024), ClaimReview/fact check, course info, estimated salary, learning video, special announcements, vehicle listing (all phased out from June 2025), home activity, video carousel, guided recipes, and the Discover "Follow" feature. Dataset markup is used only by Dataset Search, not Google Search. Breadcrumbs now show on **desktop results only**. Also retired: page annotations, Notes, AI while browsing, the `cache:` operator and cached links, the Mobile-Friendly Test and Mobile Usability report, and the Data Feed validation tool. Retiring a feature doesn't affect ranking, and you can leave the markup in place. Verify current status at /search/updates.

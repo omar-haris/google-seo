@@ -1,0 +1,19 @@
+# Generative AI in Search (AI Overviews and AI Mode)
+- These features are built on the core ranking and quality systems, using RAG and grounding plus **query fan-out**. AI Overviews appear only when they add value.
+- **Eligibility**: the page must be indexed and eligible for a snippet, and the site must be included in Search's generative AI features in Search Console. There are **no extra technical requirements and no special optimisation**.
+- Best practice is ordinary good SEO:
+  - Allow crawling, including through your CDN and bot protection.
+  - Use internal links and provide a good page experience.
+  - Keep key content in text, supported by high-quality images and video.
+  - Make structured data match the visible text.
+  - Keep Merchant Center and Business Profile up to date.
+- Write **non-commodity content**: a unique point of view and first-hand experience, not generic "7 tips" articles.
+- **Measure** with the Search Console Performance report (Web search type) and the **Generative AI performance report**. Google reports that clicks from AI Overviews tend to be higher quality.
+- **Controls**:
+  - The **Search generative AI control** in Search Console takes the site out of grounding and display in AI Overviews, AI Mode and Discover AI. It doesn't affect training and isn't a ranking signal.
+  - **Google-Extended** in robots.txt limits Gemini training and non-Search grounding. It has no effect on Search inclusion or ranking, and has no separate crawler.
+  - **GoogleOther** covers research and development crawls.
+  - `nosnippet`, `data-nosnippet` and `max-snippet` limit what can be shown or used as input. `noindex` removes the page entirely.
+  - For paywalled content, use paywall markup plus `data-nosnippet` or `max-snippet`.
+- If an AI answer misattributes your content, use the Feedback link. Fix your own page and request a recrawl, or use the Removals tool if it's urgent. Ask syndication partners to noindex. Use DMCA for copiers.
+- **Agentic browsing**: agents read screenshots, the DOM and the accessibility tree. Allow Google-Agent. Universal Commerce Protocol (UCP) is emerging.

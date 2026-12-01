@@ -1,0 +1,8 @@
+<!-- source: https://developers.google.com/search/blog/2009/04/planes-para-el-2009-en-el-equipo-de -->
+# The Webspam team's plans for 2009
+
+2009-04-01
+
+
+We published a blog post in Spanish, however it's not translated to English.
+[Start reading in Spanish](https://developers.google.com/search/blog/2009/04/planes-para-el-2009-en-el-equipo-de?hl=es).

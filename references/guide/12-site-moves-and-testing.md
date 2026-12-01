@@ -1,0 +1,11 @@
+# Site moves, hosting changes and testing
+- **Hosting or CDN change with the same URLs**: test the new host (a temporary hostname with noindex), check Googlebot access, lower the DNS TTL a week before, keep the Search Console verification, remove temporary blocks, switch DNS, monitor both servers' logs, and shut down the old host once its traffic reaches zero. Expect the crawl rate to dip and then recover.
+- **Move with URL changes** (HTTP→HTTPS, new domain, new paths):
+  - Change one thing at a time. Large sites can move a section first. Pick a low-traffic period. Expect ranking fluctuation for weeks or more.
+  - Prepare: verify **all** variants of the old and new sites; carry over settings (crawl rate, disavow file); check a bought domain for manual actions and leftover removals; make sure the server can handle heavier crawling; return 404/410 for content you're dropping.
+  - **Map old URLs to new ones**, including images, PDFs, JS and CSS. Update canonicals, hreflang and internal links. Save the new sitemap and a list of sites linking to you.
+  - Use **server-side 301 or 308 redirects**, straight to the final URL (no chains). Never redirect everything to the home page.
+  - Use the **Change of Address tool** only for domain or subdomain changes, and submit it for every verified variant. Keep redirects for **at least 1 year**. Submit the new sitemap. Update external links, social profiles and ads.
+  - Monitor both sitemaps, the Page Indexing report, the Performance report and logs.
+  - Common mistakes: leftover noindex or robots blocks, redirects to wrong URLs, not enough server capacity, stale sitemaps.
+- **A/B tests**: no cloaking (Googlebot generally doesn't keep cookies). Use `rel=canonical` from variants to the original, not noindex. Use **302** for redirect tests. End tests promptly.

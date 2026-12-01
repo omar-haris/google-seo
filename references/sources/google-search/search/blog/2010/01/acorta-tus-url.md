@@ -1,0 +1,8 @@
+<!-- source: https://developers.google.com/search/blog/2010/01/acorta-tus-url -->
+# Shorten your URLs
+
+2010-01-01
+
+
+We published a blog post in Spanish, however it's not translated to English.
+[Start reading in Spanish](https://developers.google.com/search/blog/2010/01/acorta-tus-url?hl=es).

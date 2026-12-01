@@ -1,0 +1,11 @@
+# International and multilingual
+- Use a **separate URL per language**, not cookies or Accept-Language switching (Googlebot sends no Accept-Language). Use one language per page and avoid side-by-side translations. **Don't auto-redirect** based on a guessed language; add links to switch versions. Use UTF-8 and percent-encode localised URLs.
+- **hreflang**:
+  - Use HTML `<link>` tags, the HTTP `Link` header (for PDFs) or a sitemap. Pick one method.
+  - Each version lists **itself and every other version**, with absolute URLs, and the links must be **bidirectional** or they're ignored.
+  - Add `x-default` for selector pages and unmatched languages.
+  - Codes are ISO 639-1 language, optionally with an ISO 3166-1 alpha-2 region (`en-GB`; not `UK`, `EU` or `es-419`). A region on its own is invalid. Scripts use `zh-Hans` / `zh-Hant`.
+  - Add a generic `en` page alongside regional ones.
+  - Don't combine hreflang with `media` in one tag. The canonical must be in the same language.
+- **Geotargeting options**: ccTLD (strongest; one country only), subdomain, subdirectory (`/de/`), or URL parameters (not recommended). Other signals are hreflang, server location (weak), local addresses, currency and links. Vanity ccTLDs such as .io, .co, .tv, .me and .ai, and regional TLDs .eu and .asia, are treated as generic. For same-language duplicates across regions, use canonical plus hreflang.
+- **Locale-adaptive pages**: Google may not see every variant. Treat Googlebot like a user from the country it appears to come from (it also crawls from outside the US), and keep robots rules the same across locales.

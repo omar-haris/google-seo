@@ -1,0 +1,23 @@
+# chrome-mwg-forms (19 pages)
+
+Paths are under `references/sources/chrome/`.
+
+- animated-select-picker.md — `docs/modern-web-guidance/guides/forms/animated-select-picker.md` (~2358)
+- autofill-address-form.md — `docs/modern-web-guidance/guides/forms/autofill-address-form.md` (~1385)
+- autofill-highlight-inputs.md — `docs/modern-web-guidance/guides/forms/autofill-highlight-inputs.md` (~1096)
+- autofill-payment-form.md — `docs/modern-web-guidance/guides/forms/autofill-payment-form.md` (~2692)
+- autofill-sign-in-form.md — `docs/modern-web-guidance/guides/forms/autofill-sign-in-form.md` (~2890)
+- autofill-sign-up-form.md — `docs/modern-web-guidance/guides/forms/autofill-sign-up-form.md` (~3164)
+- brand-consistent-forms.md — `docs/modern-web-guidance/guides/forms/brand-consistent-forms.md` (~2313)
+- branded-select-styling.md — `docs/modern-web-guidance/guides/forms/branded-select-styling.md` (~1618)
+- custom-select-picker-layouts.md — `docs/modern-web-guidance/guides/forms/custom-select-picker-layouts.md` (~2176)
+- form-fields-automatically-fit-contents.md — `docs/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md` (~1683)
+- forms.md — `docs/modern-web-guidance/guides/forms/forms.md` (~4976)
+- ime-safe-enter-submit.md — `docs/modern-web-guidance/guides/forms/ime-safe-enter-submit.md` (~1764)
+- required-field-feedback.md — `docs/modern-web-guidance/guides/forms/required-field-feedback.md` (~3725)
+- rich-media-picker.md — `docs/modern-web-guidance/guides/forms/rich-media-picker.md` (~2846)
+- select-menu-interaction.md — `docs/modern-web-guidance/guides/forms/select-menu-interaction.md` (~3457)
+- slider.md — `docs/modern-web-guidance/guides/forms/slider.md` (~1948)
+- sms-otp-form.md — `docs/modern-web-guidance/guides/forms/sms-otp-form.md` (~3461)
+- switch.md — `docs/modern-web-guidance/guides/forms/switch.md` (~865)
+- validate-input-after-interaction.md — `docs/modern-web-guidance/guides/forms/validate-input-after-interaction.md` (~4572)

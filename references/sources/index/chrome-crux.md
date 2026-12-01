@@ -1,0 +1,22 @@
+# chrome-crux (18 pages)
+
+Paths are under `references/sources/chrome/`.
+
+- crux.md — `docs/crux.md` (~391)
+- api.md — `docs/crux/api.md` (~6531)
+- bigquery.md — `docs/crux/bigquery.md` (~2204)
+- dashboard.md — `docs/crux/dashboard.md` (~3090)
+- Feedback and support — `docs/crux/feedback.md` (~299)
+- guides.md — `docs/crux/guides.md` (~200)
+- bigquery.md — `docs/crux/guides/bigquery.md` (~1894)
+- crux-api.md — `docs/crux/guides/crux-api.md` (~4433)
+- history-api.md — `docs/crux/guides/history-api.md` (~2661)
+- looker-studio-dashboard.md — `docs/crux/guides/looker-studio-dashboard.md` (~3427)
+- pagespeed-insights.md — `docs/crux/guides/pagespeed-insights.md` (~2269)
+- history-api.md — `docs/crux/history-api.md` (~6523)
+- methodology.md — `docs/crux/methodology.md` (~2677)
+- Dimensions — `docs/crux/methodology/dimensions.md` (~1300)
+- metrics.md — `docs/crux/methodology/metrics.md` (~3755)
+- tools.md — `docs/crux/methodology/tools.md` (~2240)
+- release-notes.md — `docs/crux/release-notes.md` (~19619)
+- vis.md — `docs/crux/vis.md` (~2263)

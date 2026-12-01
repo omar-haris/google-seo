@@ -1,0 +1,11 @@
+<!-- source: https://developers.google.com/search/blog/2011/08/videos-de-matt-cutts-marcar-enlaces-de -->
+# Matt Cutts video: Can I flag spammy links to my site that I didn't create?
+
+2011-08-30
+
+
+We published a blog post, but it's not translated to English. It's available in the following
+languages:
+
+- [German](https://developers.google.com/search/blog/2011/08/videos-de-matt-cutts-marcar-enlaces-de?hl=de)
+- [Spanish](https://developers.google.com/search/blog/2011/08/videos-de-matt-cutts-marcar-enlaces-de?hl=es)

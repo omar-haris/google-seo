@@ -1,0 +1,21 @@
+# chrome-mwg-security (17 pages)
+
+Paths are under `references/sources/chrome/`.
+
+- client-side-encryption.md — `docs/modern-web-guidance/guides/security/client-side-encryption.md` (~4119)
+- digital-signatures.md — `docs/modern-web-guidance/guides/security/digital-signatures.md` (~2867)
+- local-network-access.md — `docs/modern-web-guidance/guides/security/local-network-access.md` (~3332)
+- passkey-authentication.md — `docs/modern-web-guidance/guides/security/passkey-authentication.md` (~3133)
+- passkey-conditional-create.md — `docs/modern-web-guidance/guides/security/passkey-conditional-create.md` (~2201)
+- passkey-management.md — `docs/modern-web-guidance/guides/security/passkey-management.md` (~4635)
+- passkey-reauthentication.md — `docs/modern-web-guidance/guides/security/passkey-reauthentication.md` (~1822)
+- passkey-registration.md — `docs/modern-web-guidance/guides/security/passkey-registration.md` (~2831)
+- passkeys.md — `docs/modern-web-guidance/guides/security/passkeys.md` (~1423)
+- quick-sign-ins.md — `docs/modern-web-guidance/guides/security/quick-sign-ins.md` (~4728)
+- restrict-outbound-connections.md — `docs/modern-web-guidance/guides/security/restrict-outbound-connections.md` (~3714)
+- sanitize-untrusted-html.md — `docs/modern-web-guidance/guides/security/sanitize-untrusted-html.md` (~1607)
+- Generate a sha384- SRI hash at build time from a known-good local file — `docs/modern-web-guidance/guides/security/secure-external-subresources.md` (~4051)
+- Default (never framed): — `docs/modern-web-guidance/guides/security/security.md` (~7704)
+- trusted-types.md — `docs/modern-web-guidance/guides/security/trusted-types.md` (~2026)
+- validate-origins.md — `docs/modern-web-guidance/guides/security/validate-origins.md` (~3413)
+- verify-email-ownership.md — `docs/modern-web-guidance/guides/security/verify-email-ownership.md` (~4019)

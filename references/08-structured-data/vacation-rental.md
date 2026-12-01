@@ -1,0 +1,8 @@
+# Vacation rental (limited: requires Google Technical Account Manager & Hotel Center)
+
+Source: Google Search Central (developers.google.com/search, /crawling, Search Console Help, Search Central Blog), read page by page, Nov 2026.
+
+## Vacation rental (limited: requires Google Technical Account Manager & Hotel Center)
+- Follow Vacation Rental Policies.
+- Required: containsPlace (one Accommodation) with occupancy.value (max guests), identifier (stable, independent of content, same across languages), image (≥8 photos incl. bedroom, bathroom, common area; Property listing image requirements), latitude & longitude (≥5 decimals), name.
+- Recommended: additionalType (Apartment, Bungalow, Cabin, Chalet, Cottage, Gite, HolidayVillageRental, House, Villa, VacationRental…), address (full physical; no PO boxes), aggregateRating, brand, checkinTime/checkoutTime, containsPlace.additionalType (EntirePlace, PrivateRoom, SharedRoom), amenityFeature (English names: ac, airportShuttle, balcony, beachAccess, childFriendly, crib, elevator, fireplace, freeBreakfast, gymFitnessEquipment, heating, hotTub, instantBookable, ironingBoard, kitchen, microwave, outdoorGrill, ovenStove, patio, petsAllowed, pool, privateBeachAccess, selfCheckinCheckout, smokingAllowed, tv, washerDryer, wheelchairAccessible, wifi; non-boolean internetType, parkingType, poolType, licenseNum), bed (BedDetails numberOfBeds, typeOfBed CaliforniaKing/King/Queen/Full/Double/SemiDouble/Single), floorSize (FTK/SQFT or MTK/SQM), numberOfBathroomsTotal (RESO), numberOfBedrooms, numberOfRooms, petsAllowed, smokingAllowed, description, knowsLanguage (BCP 47), review (review.contentReferenceTime required for France listings).
