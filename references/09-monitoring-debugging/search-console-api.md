@@ -2,7 +2,8 @@
 
 Sources: `../sources/google-search/webmaster-tools/` (developers.google.com/webmaster-tools, copied 12 Dec 2026):
 `v1/searchanalytics/query.md`, `v1/urlInspection.index/inspect.md`, `v1/urlInspection.index/UrlInspectionResult.md`,
-`limits.md`, `v1/sites.md`, `v1/how-tos/all-your-data.md`; blog post `blog/2026/12/search-console-api-ai-platforms.md`.
+`limits.md`, `v1/sites.md`, `v1/how-tos/all-your-data.md`, `v1/prereqs.md`, `v1/errors.md`; blog post
+`blog/2026/12/search-console-api-ai-platforms.md`; `../sources/google-search/search/docs/monitor-debug/google-analytics-search-console.md`.
 
 ## Search Analytics: `searchanalytics.query`
 - `siteUrl`: `https://www.example.com/`, `sc-domain:example.com`, or a platform property
@@ -46,3 +47,23 @@ Sources: `../sources/google-search/webmaster-tools/` (developers.google.com/webm
 - `sitemaps.list/get/submit/delete` manage sitemaps.
 - Authorisation: OAuth scope `webmasters.readonly` (or `webmasters` to change things); the user must have access to
   the property.
+
+## Access with a service account
+A server script or agent usually calls the API as a service account. It needs two things, and each one missing
+gives a 403 (the steps are our setup notes; the rules are in `v1/prereqs.md` and `v1/errors.md`):
+1. **The API enabled in the key's own Cloud project.** Enable "Google Search Console API" in the project that owns
+   the service account key. Otherwise every call fails with 403 `accessNotConfigured` ("Your project is not
+   configured to access this API"); the JSON error also says `SERVICE_DISABLED`. Enabling the API in another
+   project does not help.
+2. **The service account added to the property.** In Search Console, Settings > Users and permissions, add the
+   service account email (`…@….iam.gserviceaccount.com`) as a user; Restricted is enough to read. "Your account must
+   have the appropriate Search Console permission on a given property" (`prereqs.md`). Until then `sites.list`
+   returns no such property and calls on it fail with a 403 about insufficient permission.
+- Use the property's exact `siteUrl`: `sc-domain:example.com` for a Domain property, the full URL with the trailing
+  slash for a URL-prefix property.
+
+**Google Analytics cannot replace Search Console for a drop.** A Google Analytics 4 service account sees sessions on the site,
+after consent: "If your site is asking users to accept tracking, and users opt out, that can skew Google Analytics
+data". It has no impressions, positions or queries. Search Console "focuses on activity that happened before a person
+arrived at your website from Google Search" (`google-analytics-search-console.md`), and a drop in Search shows first
+in impressions. Get Search Console access before diagnosing.

@@ -47,6 +47,10 @@ For a traffic drop, a penalty or "is this safe?", start with `guide/16-risk-regi
 and `guide/13-monitoring-and-debugging.md`. If the site gained traffic after launch and then lost most of it while
 it still "works fine" (common with AI-built sites), follow the triage in `guide/20-spam-detection-and-sudden-drops.md`
 and line up the drop date with Google's updates: `python3 scripts/ranking_updates.py --near <YYYY-MM-DD>`.
+Before the content audit, measure the footprint (checks B7, C6): `python3 scripts/sitemap_inventory.py <site>
+--max-files 10 --check 20` counts sitemap URLs by page type and language, hreflang alternates, lastmod freshness, and
+whether a sample is really indexable. Compare that with how many pages have something of their own; for sites built
+from a supplier or affiliate feed, see §20.4c.
 When building a site with AI, pass the launch gate in that file (§20.6) before going live.
 
 ## Where to look
@@ -66,7 +70,7 @@ When building a site with AI, pass the launch gate in that file (§20.6) before 
 | Languages and regions, hreflang | `11-international.md` | `docs-specialty.md` |
 | Site moves, hosting changes, A/B tests | `12-site-moves-and-testing.md` | `docs-crawling-indexing.md` |
 | Search Console, traffic drops, core updates, ranking systems | `13-monitoring-and-debugging.md` | `docs-monitor-debug.md`, `docs-ranking.md`, `search-console-help.md` |
-| How Google detects spam, spam updates, "gained then lost everything", AI-built site risks | `20-spam-detection-and-sudden-drops.md` | `docs-ranking.md`, `docs-essentials.md`, `blog-<year>.md` (webspam reports) |
+| How Google detects spam, spam updates, "gained then lost everything", AI-built and feed-built site risks | `20-spam-detection-and-sudden-drops.md` | `docs-ranking.md`, `docs-essentials.md`, `blog-<year>.md` (webspam reports) |
 | Explicit content, SafeSearch | `14-explicit-content-safesearch.md` | `docs-specialty.md` |
 | Business details, Business Profile | `15-business-presence.md` | `docs-fundamentals.md` |
 | Manual actions, security issues, demotions, removals | `16-risk-register-remove-demote-restrict.md` | `docs-essentials.md`, `search-console-help.md` |
@@ -101,8 +105,8 @@ size. Do not load a whole folder.
 
 ## Keeping it current
 
-`scripts/sync.py` downloads the pages again and `scripts/build_index.py` rebuilds the index; both need Python 3
-only. `references/sources/README.md` lists what was copied, when, and what could not be copied. A fillable version
+`scripts/sync.py` downloads the pages again and `scripts/build_index.py` rebuilds the index;
+`scripts/ranking_updates.py` and `scripts/sitemap_inventory.py` help diagnose a drop. All need Python 3 only. `references/sources/README.md` lists what was copied, when, and what could not be copied. A fillable version
 of the audit checklist is in `assets/google-seo-audit-checklist.xlsx`.
 
 The Google help-centre pages (`sources/search-console-help/` and its index file) are not part of the public copy of
