@@ -59,7 +59,7 @@ Use this table for every audit. Give each check **Pass / Fail / N/A**, then repo
 | E4 | Content quality | About, contact and customer-service information easy to find (transactional sites: returns, support) | Rater guidelines: Low quality | Site navigation review | High |
 | E5 | Content quality | YMYL content (health, money, safety, civic) accurate, sourced, reviewed by experts; matches expert consensus | Reliable information; rater guidelines | Expert review; citations | Critical |
 | E6 | Content quality | No search-engine-first signs: writing to word count, chasing off-topic trends, fake freshness, unanswered promises | Helpful content warning signs | Editorial review | High |
-| E7 | Content quality | Dates changed only with substantial updates; visible dates match structured data | Byline dates; helpful content | Compare edits vs dateModified | Medium |
+| E7 | Content quality | Dates changed only with substantial updates; visible dates match structured data | Byline dates; helpful content | Compare edits vs dateModified; datePublished vs the record's creation date and the site's launch (no back-dated seed or import dates) | Medium |
 | E8 | Content quality | Reviews show first-hand testing (photos, measurements, pros/cons, comparisons, multiple sellers) | Reviews system | Review page audit | High |
 | E9 | Content quality | Titles/headlines are descriptive, not clickbait or exaggerated | Helpful content; Discover policies | Title audit | Medium |
 | E10 | Content quality | Low-value sections improved, consolidated or removed (thin tag pages, empty categories, filler) | Core updates guidance; rater Low/Lowest | Content inventory vs traffic | Medium |
