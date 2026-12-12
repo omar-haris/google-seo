@@ -33,6 +33,7 @@ Each file holds the full page-by-page notes for one topic. Open only the files a
 - `references/03-spam-policies-penalties/complete-list-of-manual-actions.md` — Complete list of manual actions
 - `references/03-spam-policies-penalties/content-policies-for-google-search.md` — Content policies for Google Search (support.google.com/websearch/answer/10622781)
 - `references/03-spam-policies-penalties/discover-content-policies.md` — Discover content policies (9982767)
+- `references/03-spam-policies-penalties/how-google-detects-spam.md` — How Google detects spam (How Search Works page, webspam reports 2015–2022)
 - `references/03-spam-policies-penalties/malware-unwanted-software.md` — Malware & unwanted software
 - `references/03-spam-policies-penalties/manual-actions-general.md` — Manual actions — general
 - `references/03-spam-policies-penalties/prevent-malware-infection.md` — Prevent malware infection

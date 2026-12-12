@@ -2,10 +2,10 @@
 
 Paths are under `references/sources/google-search/`.
 
-- Optimizing your website for generative AI features on Google Search — `search/docs/fundamentals/ai-optimization-guide.md` (~5061)
+- Google's Guide to Optimizing for Generative AI Features on Google Search — `search/docs/fundamentals/ai-optimization-guide.md` (~6025)
 - Creating helpful, reliable, people-first content — `search/docs/fundamentals/creating-helpful-content.md` (~3879)
 - Do you need an SEO? — `search/docs/fundamentals/do-i-need-seo.md` (~2050)
-- Attribution and factuality in Search generative AI features — `search/docs/fundamentals/gen-ai-attribution-factuality.md` (~2493)
+- Attribution and factuality in Search generative AI features — `search/docs/fundamentals/gen-ai-attribution-factuality.md` (~2626)
 - Control how your content is used for generative AI at Google — `search/docs/fundamentals/gen-ai-controls.md` (~1993)
 - How to Get Information on Google — `search/docs/fundamentals/get-on-google.md` (~1988)
 - SEO Guide for Web Developers — `search/docs/fundamentals/get-started-developers.md` (~2405)

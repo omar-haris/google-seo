@@ -2,11 +2,11 @@
 
 Paths are under `references/sources/google-search/`.
 
-- Analyze your social and video platform content performance in Search Console — `search/docs/monitor-debug/analyze-social-video-content.md` (~2688)
+- Analyze Social and Video Content in Search Console — `search/docs/monitor-debug/analyze-social-video-content.md` (~3465)
 - How to Create a Search Console Bubble Chart — `search/docs/monitor-debug/bubble-chart-analysis.md` (~2638)
 - Debug Google Search Traffic Drops — `search/docs/monitor-debug/debugging-search-traffic-drops.md` (~3915)
 - Using Search Console and Google Analytics Data for SEO — `search/docs/monitor-debug/google-analytics-search-console.md` (~5073)
-- Identify Google Search traffic in your web analytics or server logs — `search/docs/monitor-debug/identify-google-search-traffic.md` (~1434)
+- Identify Google Search Traffic in Analytics and Logs — `search/docs/monitor-debug/identify-google-search-traffic.md` (~1917)
 - Prevent user-generated spam on your site and platform — `search/docs/monitor-debug/prevent-abuse.md` (~1531)
 - How To Use Search Console — `search/docs/monitor-debug/search-console-start.md` (~1570)
 - Debugging with Google Search Operators — `search/docs/monitor-debug/search-operators.md` (~538)

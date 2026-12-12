@@ -2,4 +2,4 @@
 
 Paths are under `references/sources/google-search/`.
 
-- Latest documentation updates — `search/updates.md` (~50739)
+- Latest documentation updates — `search/updates.md` (~52656)

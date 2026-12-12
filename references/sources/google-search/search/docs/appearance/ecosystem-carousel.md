@@ -12,8 +12,8 @@ After clicking a tile in the carousel, the searcher is taken directly to that we
 of websites in the carousel is determined by Search ranking algorithms based on non-discriminatory
 ranking principles designed to ensure users see the most relevant results for their location and
 language. To be eligible to appear in the carousel, check to see if you
-[meet the requirements](https://developers.google.com/search/docs/appearance/ecosystem-carousel#requirements), and if you do,
-[express interest in the feature](https://developers.google.com/search/docs/appearance/ecosystem-carousel#express-interest).
+[meet the requirements](https://developers.google.com/search/docs/appearance/ecosystem-carousel.md.txt#requirements), and if you do,
+[express interest in the feature](https://developers.google.com/search/docs/appearance/ecosystem-carousel.md.txt#express-interest).
 
 ## Feature availability
 
@@ -22,6 +22,12 @@ This feature is available in
 [European Economic Area](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:European_Economic_Area_(EEA))
 (EEA) countries for queries related to weather, sports, finance, and translate on both desktop and
 mobile devices.
+
+
+The ecosystem carousel can also appear in AI Mode for users in the EEA where AI Mode is
+available. To make your site eligible for display in an ecosystem carousel in AI Mode, you must
+make sure your site is
+[included in Search generative AI features in Search Console](https://support.google.com/webmasters/answer/16908024).
 
 ## Requirements
 

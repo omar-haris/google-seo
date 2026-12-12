@@ -1,5 +1,7 @@
 # Preferred sources
 
+> **Renamed 1 Dec 2026: "favorites".** Preferred sources in Search and follows on Search profiles and Discover are now one feature called favorites (source: `../sources/google-search/search/docs/appearance/favorites.md`). Uncustomised JavaScript buttons show the new branding with no code change. Since 4 Dec 2026 the button label can be set with `data-label` (`default`, `source` or `creator`) and examples use the `google-favorites-btn` attribute; `google-add-preferred-source-btn` keeps working.
+
 Source: Google Search Central (developers.google.com/search, /crawling, Search Console Help, Search Central Blog), read page by page, Nov 2026.
 
 ## Preferred sources

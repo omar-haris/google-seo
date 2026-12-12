@@ -2,10 +2,10 @@
 
 Every page below is a copy of the publisher's own page. Open an index file to find a page,
 or Grep `references/sources/` for a keyword. Sizes are approximate tokens.
-Total: 2548 pages.
+Total: 2549 pages.
 
 ## Google Search Central and Crawling docs (developers.google.com/search, /crawling)
-Folder: `references/sources/google-search/` (2001 pages)
+Folder: `references/sources/google-search/` (2002 pages)
 
 - `index/blog-2005.md` — 32 pages, ~18159 tokens
 - `index/blog-2006.md` — 83 pages, ~49907 tokens
@@ -28,17 +28,17 @@ Folder: `references/sources/google-search/` (2001 pages)
 - `index/blog-2023.md` — 48 pages, ~44839 tokens
 - `index/blog-2024.md` — 32 pages, ~31976 tokens
 - `index/blog-2025.md` — 34 pages, ~34369 tokens
-- `index/blog-2026.md` — 24 pages, ~23022 tokens
+- `index/blog-2026.md` — 26 pages, ~27061 tokens
 - `index/blog-authors.md` — 83 pages, ~12536 tokens
 - `index/blog-hub.md` — 1 pages, ~384 tokens
 - `index/crawling.md` — 23 pages, ~43278 tokens
-- `index/docs-appearance.md` — 41 pages, ~64617 tokens
-- `index/docs-crawling-indexing.md` — 41 pages, ~88091 tokens
+- `index/docs-appearance.md` — 37 pages, ~57347 tokens
+- `index/docs-crawling-indexing.md` — 41 pages, ~88349 tokens
 - `index/docs-essentials.md` — 3 pages, ~11015 tokens
-- `index/docs-fundamentals.md` — 12 pages, ~35463 tokens
-- `index/docs-monitor-debug.md` — 16 pages, ~32080 tokens
-- `index/docs-ranking.md` — 4 pages, ~4342 tokens
-- `index/docs-specialty.md` — 15 pages, ~26519 tokens
+- `index/docs-fundamentals.md` — 12 pages, ~36560 tokens
+- `index/docs-monitor-debug.md` — 16 pages, ~33340 tokens
+- `index/docs-ranking.md` — 7 pages, ~10406 tokens
+- `index/docs-specialty.md` — 15 pages, ~26697 tokens
 - `index/docs-structured-data.md` — 38 pages, ~289130 tokens
 - `index/search-apis.md` — 15 pages, ~17448 tokens
 - `index/search-blog.md` — 1 pages, ~432 tokens
@@ -49,7 +49,7 @@ Folder: `references/sources/google-search/` (2001 pages)
 - `index/search-hub.md` — 2 pages, ~5332 tokens
 - `index/search-news.md` — 1 pages, ~552 tokens
 - `index/search-podcasts.md` — 1 pages, ~851 tokens
-- `index/search-updates.md` — 1 pages, ~50739 tokens
+- `index/search-updates.md` — 1 pages, ~52656 tokens
 
 ## Search Console Help (support.google.com/webmasters)
 Folder: `references/sources/search-console-help/` (168 pages)

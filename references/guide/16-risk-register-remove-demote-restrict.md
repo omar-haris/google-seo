@@ -1,5 +1,5 @@
 # Everything that can REMOVE, DEMOTE or RESTRICT a site (risk register)
-Use this register when someone asks "why did we drop or disappear?" or "is this safe?". There are five ways Google reduces visibility, plus some non-penalty causes. Identify which one applies before you recommend anything.
+Use this register when someone asks "why did we drop or disappear?" or "is this safe?". There are five ways Google reduces visibility, plus some non-penalty causes. Identify which one applies before you recommend anything. For how spam is detected (at crawl time, again after indexing, then by people), the step-by-step triage of a sudden drop, and the patterns that get AI-built sites demoted, read `20-spam-detection-and-sudden-drops.md`.
 
 | Mechanism | What happens | Where you see it | How to recover |
 |---|---|---|---|

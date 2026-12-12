@@ -4,10 +4,11 @@
 - Key reports and tools: Performance (16 months; queries, pages, countries, devices, search appearance, the Generative AI report, Discover); Page Indexing; URL Inspection (live test, request indexing with a quota); Sitemaps; Crawl Stats; robots.txt report; Core Web Vitals; HTTPS; Rich result status reports; Video indexing; Manual Actions; Security Issues; Removals; Change of Address. Search Console data uses Pacific Time.
 - Search Console counts clicks; Google Analytics counts sessions. They won't match because of tagging gaps, consent, timezone, attribution, canonical-only reporting, PDFs and bot filtering. Compare trends, not totals. Use Looker Studio and BigQuery exports.
 - Google traffic is identified by the referer `https://www.google.<tld>/` (origin only) or the Android app referer. It can be blank because of privacy settings.
-- **Platform properties**: TikTok, Instagram, X and YouTube accounts can be added to Search Console.
+- **Platform properties**: TikTok, Instagram, X and YouTube accounts can be added to Search Console. **Property groups** show a site and its channels in one view.
+- **Generative AI data**: the generative AI performance reports show impressions, clicks and CTR for AI Overviews, AI Mode and Discover AI features. The Insights report groups AI queries into query groups with an impression share. In the API, `searchanalytics.query` with `"scope": "generativeAi"` returns the same data (from 18 May 2026; no position or query dimension). Platform properties work in the API with a `sc-creator-profile:` `siteUrl`. UK clicks from AI features arrive with `googsrc=ai-uk`.
 
 ### 13.2 Debugging a traffic drop
-1. Check the Search Console Data Anomalies page and the Search Status Dashboard (algorithm updates).
+1. Check the Search Console Data Anomalies page and the Search Status Dashboard (algorithm updates). `python3 scripts/ranking_updates.py --near <first day of the drop>` lists the updates around that date. A new site that gained and then lost almost everything: follow the triage in `20-spam-detection-and-sudden-drops.md`.
 2. Look at the shape of the drop. Site-wide and sharp suggests a technical issue, a manual action or security. Gradual or page-level suggests a misplaced noindex. Seasonal suggests changing interest (check Google Trends).
 3. If impressions dropped too, look for a ranking, indexing or demand problem. If impressions are stable but clicks fell, look at the title and snippet, or competitors' rich results or SERP features.
 4. Compare 16 months, and the last 3 months against the previous 3 months and the same period last year. Split by query, page, country, device and search type. Sort the pages table by click difference.

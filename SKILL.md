@@ -13,7 +13,7 @@ properties, limits or examples matter.
 
 | Layer | Where | Use it for |
 |---|---|---|
-| Guide | `references/guide/` (19 topic files) | The rules in short form. First stop for every question. |
+| Guide | `references/guide/` (20 topic files) | The rules in short form. First stop for every question. |
 | Page notes | `references/01-…` to `references/13-audit/`, listed in `references/INDEX.md` | Short notes per Google page, and the scored audit checklist. |
 | Sources | `references/sources/`, listed in `references/sources/INDEX.md` | The publisher's own pages, word for word. The truth. |
 
@@ -44,7 +44,10 @@ While building, check each change against the guide file for its area and say wh
    links, titles, headings and alt text; structured data and other enhancements.
 5. Make the fixes in the code when asked, then re-run the failed checks.
 For a traffic drop, a penalty or "is this safe?", start with `guide/16-risk-register-remove-demote-restrict.md`
-and `guide/13-monitoring-and-debugging.md`.
+and `guide/13-monitoring-and-debugging.md`. If the site gained traffic after launch and then lost most of it while
+it still "works fine" (common with AI-built sites), follow the triage in `guide/20-spam-detection-and-sudden-drops.md`
+and line up the drop date with Google's updates: `python3 scripts/ranking_updates.py --near <YYYY-MM-DD>`.
+When building a site with AI, pass the launch gate in that file (§20.6) before going live.
 
 ## Where to look
 
@@ -63,6 +66,7 @@ and `guide/13-monitoring-and-debugging.md`.
 | Languages and regions, hreflang | `11-international.md` | `docs-specialty.md` |
 | Site moves, hosting changes, A/B tests | `12-site-moves-and-testing.md` | `docs-crawling-indexing.md` |
 | Search Console, traffic drops, core updates, ranking systems | `13-monitoring-and-debugging.md` | `docs-monitor-debug.md`, `docs-ranking.md`, `search-console-help.md` |
+| How Google detects spam, spam updates, "gained then lost everything", AI-built site risks | `20-spam-detection-and-sudden-drops.md` | `docs-ranking.md`, `docs-essentials.md`, `blog-<year>.md` (webspam reports) |
 | Explicit content, SafeSearch | `14-explicit-content-safesearch.md` | `docs-specialty.md` |
 | Business details, Business Profile | `15-business-presence.md` | `docs-fundamentals.md` |
 | Manual actions, security issues, demotions, removals | `16-risk-register-remove-demote-restrict.md` | `docs-essentials.md`, `search-console-help.md` |
@@ -90,7 +94,8 @@ size. Do not load a whole folder.
    redirects) taken from the source page's own examples.
 6. **Dates matter.** The copy was taken on the date in `references/sources/README.md`. For anything recent, read
    `sources/google-search/search/updates.md` and the newest `blog-<year>.md` index, and tell the user to check
-   https://developers.google.com/search/updates and the Search Status Dashboard.
+   https://developers.google.com/search/updates and the Search Status Dashboard. `scripts/ranking_updates.py`
+   reads the dashboard's live feed, so ranking update dates never depend on the copy.
 7. Blog posts are history: an old post can describe a feature that is gone. When a blog post and a docs page
    disagree, the docs page wins.
 

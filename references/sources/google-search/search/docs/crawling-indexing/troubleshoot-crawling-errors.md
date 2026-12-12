@@ -74,7 +74,7 @@ time, either Google doesn't know about them, the content is blocked, your site h
 maximum serving capacity, or you are [out of crawl budget](https://developers.google.com/crawling/docs/crawl-budget.md.txt#more-crawl-budget).
 
 1. Tell Google about your new pages: update your sitemaps to reflect new URLs.
-2. Examine your robots.txt rules to confirm that you're not accidentally blocking pages.
+2. Examine your `robots.txt` rules to confirm that you're not accidentally blocking pages. Also check whether an allowed URL redirects to a URL blocked by `robots.txt` (for example, on another domain that has its own `robots.txt` file, or to a blocked login or registration page triggered after a certain number of page views). Google's crawlers check `robots.txt` at every redirect hop, so if a destination URL is blocked, the original URL is also considered blocked, and reported as such in Search Console.
 3. Review your crawling priorities (a.k.a. use your crawl budget wisely). [Manage
    your inventory](https://developers.google.com/crawling/docs/crawl-budget#manage_inventory) and [improve your site's crawling efficiency](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors.md.txt#improve_crawl_efficiency).
 4. [Check that you're not running out of serving capacity](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors.md.txt#availability_issues). Googlebot will scale back its crawling if it detects that your servers are having trouble responding to crawl requests.

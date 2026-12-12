@@ -45,7 +45,7 @@ Three layers. The agent reads only what the task needs.
 | Layer | What | Size |
 |---|---|---|
 | `SKILL.md` | The two modes (build, audit and fix), a routing table, the rules for answering | about 100 lines |
-| `references/guide/` | The rules in short form, 19 topics | 19 files |
+| `references/guide/` | The rules in short form, 20 topics | 20 files |
 | `references/sources/` | Google's own pages, word for word, with an index that gives each page's size | 2,380 pages |
 
 When a short rule and a Google page disagree, the Google page wins.
@@ -64,7 +64,8 @@ Topics: crawling, robots.txt, sitemaps, canonicals, redirects, JavaScript SEO, s
 snippets, images and video, international and ecommerce SEO, site moves, spam policies, manual actions, Search
 Console.
 
-The copy was taken on 2026-12-01. To refresh it (Python 3, nothing to install):
+The copy was taken on 2026-12-01; the pages Google changed up to 2026-12-12 were refreshed. To refresh it
+(Python 3, nothing to install):
 
 ```sh
 python3 scripts/sync.py out && cp -R out/pages/. references/sources/google-search/

@@ -1,4 +1,4 @@
-<!-- source: https://developers.google.com/search/docs/appearance/core-updates -->
+<!-- source: https://developers.google.com/search/docs/ranking/core-updates -->
 # Google Search's Core Updates | Google Search Central
 
 # Google Search's core updates and your website
@@ -42,21 +42,21 @@ use Search Console to determine whether you need to make a change.
 1. **Confirm that the core update has finished rolling out.** Check the [Search Status Dashboard](https://status.search.google.com/) and take note of the start and end date of the core update.
 2. **Compare the right dates** : We recommend waiting at least a full week after a core update completes before analyzing your site in Search Console. After a week, try [comparing this week with a week before](https://support.google.com/webmasters/answer/7576553#comparingdata) the core update started rolling out; this way you'll be able to better pinpoint what exactly has changed.
 3. **Review your top pages and queries.** Assess how they were ranking before and after the core update: is the drop small or large?
-   - **[Small drop in position](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops#small)
+   - **[Small drop in position](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops.md.txt#small)
      (dropping from position 2 to 4)**: There's no need to take drastic action (in fact, we recommend avoiding making changes to content that's already performing well).
-   - **Large drop in position (dropping from position 4 to 29)** : Do a [deeper assessment](https://developers.google.com/search/docs/appearance/core-updates#assess-large-drop).
-4. **[Analyze different search types separately](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops#analyze-different-search-types-separately)**: This can help you understand whether the drop you've seen happened in Web Search, Google Images, Video mode, or the News tab.
+   - **Large drop in position (dropping from position 4 to 29)** : Do a [deeper assessment](https://developers.google.com/search/docs/ranking/core-updates.md.txt#assess-large-drop).
+4. **[Analyze different search types separately](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops.md.txt#analyze-different-search-types-separately)**: This can help you understand whether the drop you've seen happened in Web Search, Google Images, Video mode, or the News tab.
 
 ## Assessing a large drop in position
 
 
 If you're seeing a sustained, large drop in position for your site as a whole, read through
-the [self-assessment](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) to check
+the [self-assessment](https://developers.google.com/search/docs/fundamentals/creating-helpful-content.md.txt) to check
 if your site overall (not just individual pages) is delivering content that's helpful,
 reliable, and people first. Specifically, we recommend keeping the following in mind:
 
-- **Take a close look at your site as a whole, and try to be objective.** You might also ask others you trust (that are unaffiliated with your site) to do an [assessment using the questions](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
-- **Evaluate the pages that were most impacted.** Look closely at these to understand how these pages may perform against the [self-assessment questions](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). For example, there may be other pages on the web that are doing a better job of helping the searcher.
+- **Take a close look at your site as a whole, and try to be objective.** You might also ask others you trust (that are unaffiliated with your site) to do an [assessment using the questions](https://developers.google.com/search/docs/fundamentals/creating-helpful-content.md.txt).
+- **Evaluate the pages that were most impacted.** Look closely at these to understand how these pages may perform against the [self-assessment questions](https://developers.google.com/search/docs/fundamentals/creating-helpful-content.md.txt). For example, there may be other pages on the web that are doing a better job of helping the searcher.
 
 ## Things to keep in mind when making changes
 
@@ -79,3 +79,12 @@ improvements. We're continually making updates to our search algorithms, includi
 updates. These updates are not announced because they aren't widely noticeable, but they are
 another way that your content can see a rise in position (if you've made improvements).
 Keep in mind that there's no guarantee that changes you make to your website will result in noticeable impact in search results, and that positions in Google Search results aren't static or fixed in place. Google's search results are dynamic in nature because user expectations evolve and the open web itself is constantly changing with new and updated content. This constant change can cause both gains and drops in organic Search traffic.
+
+## Send feedback on these resources
+
+
+If you have feedback on these resources, you can let
+us know by clicking the **Send us feedback** button. We review submissions in aggregate to
+so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how
+individual sites or URLs rank in Google Search.
+<button class="button"> Send us feedback </button>

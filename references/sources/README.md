@@ -1,6 +1,9 @@
 # Sources
 
 Copies of the publishers' own pages, taken on **2026-12-01**. These are the truth for this skill.
+**2026-12-12:** the pages in the documentation changelog from 1 to 11 December were downloaded again (20 pages,
+including two new blog posts). Google moved its ranking pages to `/search/docs/ranking/` and renamed four pages; the
+old copies were removed. Pages Google downloads now carry a title line, `.md.txt` links and a feedback footer.
 Each file starts with `<!-- source: URL -->`. Find pages through `INDEX.md` and the files in `index/`.
 
 | Folder | What | Pages | How it was copied |

@@ -24,6 +24,7 @@ The rules in short form, one file per topic. Older text refers to sections by nu
 | §15C | `18-blog-and-changelog-rules.md` |
 | §16 | `../13-audit/scored-audit-checklist.md` |
 | §17 | `19-key-numbers.md` |
+| new (Dec 2026) | `20-spam-detection-and-sudden-drops.md` |
 | §19 | `../INDEX.md` (page notes) and `../sources/INDEX.md` (source pages) |
 
 These files are summaries. The source pages in `../sources/` are the truth; if they disagree, fix the guide file.

@@ -135,7 +135,8 @@ You can find more complex examples and full documentation at
 
 - As with all XML files, all tag values must be [entity escaped](https://www.sitemaps.org/protocol.html#escaping).
 - Google ignores `<priority>` and `<changefreq>` values.
-- Google uses the `<lastmod>` value if it's consistently and verifiably (for example by comparing to the last modification of the page) accurate.
+- Google uses the `<lastmod>` value if it's consistently and verifiably (for example by comparing to the last modification of the page) accurate. The value must use [W3C
+  Datetime format](https://www.w3.org/TR/NOTE-datetime), as specified by the [Sitemaps protocol](https://www.sitemaps.org/protocol.html#lastmoddef). You can omit the time portion (for example, `2026-02-21`, which defaults to midnight UTC), but if you include a time, you must also specify a time zone offset (for example, `2026-02-21T18:00:15+00:00`) or the date is treated as invalid.
 
   > [!NOTE]
   > The `<lastmod>` value should reflect the date and time of the last significant update to the page. For example, an update to the main content, the structured data, or links on the page is generally considered significant, however an update to the copyright date is not.
@@ -208,6 +209,9 @@ For this, open a text editor such as
 and follow a syntax described in the [Sitemap Formats](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap.md.txt#sitemapformat) section. You
 can name the file anything you like as long as
 [the characters are allowed in a URL](https://developers.google.com/maps/url-encoding.md.txt).
+Avoid word processors that can convert straight quotes (`'` or
+`"`) into curly quotes and cause XML parsing errors; alternatively,
+check your word processor's documentation for turning off curly quotes.
 
 
 You can manually create larger sitemaps, but it's a tedious process and hard to maintain long

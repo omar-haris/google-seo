@@ -10,6 +10,182 @@ page to your [feed reader](https://en.wikipedia.org/wiki/Comparison_of_feed_aggr
 or add the feed URL directly:
 `https://developers.google.com/search/updates/search_docs_updates.rss`.
 
+## December 2026
+
+December 11
+:
+
+    ### Updated UGC Fresh Data Program eligibility criteria for forum and Q\&A platforms
+
+
+    **What** : Updated the
+    [UGC Fresh Data Program](https://developers.google.com/search/docs/appearance/ugc-fresh-data-program.md.txt)
+    documentation to clarify that dedicated public creator profile pages are optional for
+    forum and Q\&A platforms (while unique creator attribution remains required), add
+    peer-to-peer Q\&A discussions under content focus, and include `QAPage`
+    with `upvoteCount` and `answerCount` under structured data examples.
+
+
+    **Why**: To ensure forum and Q\&A platforms without public creator profile pages know
+    they are eligible to apply and understand the supported structured data markup.
+
+December 9
+:
+
+    ### Updated guidance on allowing Googlebot to fetch explicit video files
+
+
+    **What** : Updated the
+    [allow Google to fetch your video content files](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#allow-google-to-fetch)
+    section of our documentation for sites with explicit content to clarify that sites hosting a
+    significant amount of explicit video content without crawlable video files may experience
+    demotion across all explicit pages (including non-video pages) in both web and video
+    search results.
+
+
+    **Why**: To accurately reflect that failing to allow Googlebot to fetch explicit video
+    files can affect ranking across Google Search, not only in Video mode, so site owners
+    hosting explicit videos know to make their video files crawlable.
+
+December 7
+:
+
+    ### Ported still-relevant guidance from 2006 blog posts
+
+
+    **What** : Ported still-relevant guidance from our 2006 blog posts
+    to our documentation, including how redirects to
+    `robots.txt`-blocked URLs are reported in
+    [crawling
+    error troubleshooting](https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors#not_crawled_should_be), W3C Datetime time zone requirements for
+    `<lastmod>` and avoiding curly quotes in manual XML
+    [sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap.md.txt),
+    and accented-character matching in
+    [multilingual
+    site guidance](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites#multilingual).
+
+
+    **Why**: To preserve still-accurate guidance from early Search
+    Central blog posts in our documentation.
+
+December 4
+:
+
+    ### Added button label options and a new button attribute to the favorites documentation
+
+
+    **What** : Added a section to the
+    [favorites documentation](https://developers.google.com/search/docs/appearance/favorites.md.txt#button-label)
+    about customizing the "Add to favorites" button label with the
+    `data-label` attribute (`default`, `source`, or
+    `creator`), and updated the JavaScript button examples to use the new
+    `google-favorites-btn` attribute.
+
+
+    **Why** : You can now choose a button label that better describes whether readers
+    are adding a publication or a creator to their favorites. If you already use the
+    `google-add-preferred-source-btn` attribute, your button continues to work
+    and you don't need to change your code.
+
+    ### Bringing the aggregator and supplier features to AI Mode and AI Overviews
+
+
+    **What** : Updated the
+    [aggregator feature](https://developers.google.com/search/docs/appearance/aggregator-feature.md.txt) and
+    [supplier feature](https://developers.google.com/search/docs/appearance/supplier-feature.md.txt) documentation
+    to reflect that these features can also appear in AI Mode and AI Overviews.
+
+
+    **Why**: The aggregator and supplier features are now available in AI Mode and AI
+    Overviews.
+
+December 3
+:
+
+    ### Bringing the ecosystem carousel to AI Mode
+
+
+    **What** : Updated the
+    [ecosystem carousel](https://developers.google.com/search/docs/appearance/ecosystem-carousel.md.txt) documentation
+    to reflect that this feature can also appear in AI Mode.
+
+
+    **Why**: The ecosystem carousel is now available in AI Mode.
+
+December 2
+:
+
+    ### Consolidated the AI features documentation into the AI optimization guide
+
+
+    **What** : Removed the AI features and your website page, which now redirects to the
+    [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide.md.txt).
+    We also updated the AI optimization guide with a
+    [section about controlling how your content appears in generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide.md.txt#control),
+    links to our guidance on
+    [attribution and factuality in Search generative AI features](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality.md.txt),
+    and information about identifying Search traffic in your own web analytics.
+
+
+    **Why**: The AI features page was mostly outdated and duplicated the AI optimization
+    guide.
+
+    ### Expanded the aggregator and supplier units to include South Africa
+
+
+    **What** : Updated the
+    [aggregator unit](https://developers.google.com/search/docs/appearance/aggregator-feature.md.txt) and
+    [supplier unit](https://developers.google.com/search/docs/appearance/supplier-feature.md.txt) documentation to
+    reflect that these features are now available to users in South Africa.
+
+
+    **Why**: These features are now available in South Africa.
+
+December 1
+:
+
+    ### Added tips for using new generative AI reporting in Search Console
+
+
+    **What** : Updated the
+    [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide.md.txt#measure-visibility-in-generative-ai-features-with-search-console)
+    and the
+    [social and video platform content performance guide](https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content.md.txt)
+    with tips for analyzing your data and information about new Search Console
+    reporting, including clicks and CTR in the generative AI performance reports, AI query
+    groups and impression share in the Insights report, generative AI reporting for platform
+    properties, and property groups.
+
+
+    **Why** : These Search Console features are now available. To learn more, check out
+    our
+    [blog post about the new Search Console reporting](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights.md.txt).
+
+    ### Updated preferred sources and Search profile documentation for favorites
+
+
+    **What** : Updated the
+    [favorites](https://developers.google.com/search/docs/appearance/favorites.md.txt) (formerly preferred sources)
+    and [Search profile badge](https://developers.google.com/search/docs/appearance/search-profiles.md.txt)
+    documentation to reflect the unified favorites branding across Google Search and
+    Discover. Existing JavaScript button implementations that haven't been customized
+    automatically display the updated branding with no code changes required.
+
+
+    **Why**: Google unified preferred sources in Search and follows on Search profiles
+    and Discover under favorites.
+
+    ### Added information about the `googsrc=ai-uk` URL parameter
+
+
+    **What** : Added a section to the
+    [identifying Google Search traffic guide](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic.md.txt#ai-features)
+    about the `googsrc=ai-uk` URL parameter.
+
+
+    **Why**: To explain how to identify traffic from users in the UK who clicked a link to
+    your site from generative AI features in Google Search.
+
 ## November 2026
 
 November 27
@@ -52,9 +228,9 @@ November 24
     **What** : Added a [ranking section](https://developers.google.com/search/docs/ranking) to the Search
     Central documentation, which includes the following new pages:
 
-    - [Our principles for ranking results](https://developers.google.com/search/docs/ranking/principles-for-ranking-results)
-    - [How to stay informed on Google Search ranking updates](https://developers.google.com/search/docs/ranking/stay-informed)
-    - [Submit feedback about ranking changes in Google Search](https://developers.google.com/search/docs/ranking/submit-feedback)
+    - [Our principles for ranking results](https://developers.google.com/search/docs/ranking/principles-for-ranking-results.md.txt)
+    - [How to stay informed on Google Search ranking updates](https://developers.google.com/search/docs/ranking/stay-informed.md.txt)
+    - [Submit feedback about ranking changes in Google Search](https://developers.google.com/search/docs/ranking/submit-feedback.md.txt)
 
 
     **Why**: To bring information about how Google Search ranks results, how we give notice
@@ -65,8 +241,8 @@ November 24
 
     **What**: Added the following new pages to the Search Central documentation:
 
-    - [Control how your content is used for generative AI at Google](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)
-    - [Attribution and factuality in Search generative AI features](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality)
+    - [Control how your content is used for generative AI at Google](https://developers.google.com/search/docs/fundamentals/gen-ai-controls.md.txt)
+    - [Attribution and factuality in Search generative AI features](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality.md.txt)
 
 
     **Why**: To better explain the available controls for managing how content is used for
@@ -119,8 +295,8 @@ November 9
     ### Added "things to do" query support to the aggregator and supplier units
 
 
-    **What** : Updated the [aggregator unit](https://developers.google.com/search/docs/appearance/aggregator-unit.md.txt) and
-    [supplier unit](https://developers.google.com/search/docs/appearance/supplier-unit.md.txt)
+    **What** : Updated the [aggregator unit](https://developers.google.com/search/docs/appearance/aggregator-feature.md.txt) and
+    [supplier unit](https://developers.google.com/search/docs/appearance/supplier-feature.md.txt)
     documentation to include support for "things to do" queries.
 
 
@@ -226,8 +402,8 @@ September 18
     ### Added local business query support to the aggregator and supplier units
 
 
-    **What** : Updated the [aggregator unit](https://developers.google.com/search/docs/appearance/aggregator-unit.md.txt) and
-    [supplier unit](https://developers.google.com/search/docs/appearance/supplier-unit.md.txt)
+    **What** : Updated the [aggregator unit](https://developers.google.com/search/docs/appearance/aggregator-feature.md.txt) and
+    [supplier unit](https://developers.google.com/search/docs/appearance/supplier-feature.md.txt)
     documentation to include support for local business queries.
 
 
@@ -252,7 +428,7 @@ September 8
 
 
     **What** : Added documentation about
-    [regional differences in Search experience](https://developers.google.com/search/docs/appearance/aggregator-features.md.txt),
+    [regional differences in Search experience](https://developers.google.com/search/docs/appearance/overview-regional-differences.md.txt),
     which includes information about search experiences available in
     certain countries, such as aggregator units, supplier units, and carousels.
 
@@ -306,7 +482,7 @@ August 20
     ### New custom button for preferred sources
 
 
-    **What** : Updated the [preferred sources documentation](https://developers.google.com/search/docs/appearance/preferred-sources.md.txt)
+    **What** : Updated the [preferred sources documentation](https://developers.google.com/search/docs/appearance/preferred-sources)
     to include instructions on how to add the new custom, interactive button to your site.
 
 
@@ -484,7 +660,7 @@ May 27
 
 
     **What** : Updated the feature availability section of the
-    [preferred sources documentation](https://developers.google.com/search/docs/appearance/preferred-sources.md.txt) to
+    [preferred sources documentation](https://developers.google.com/search/docs/appearance/preferred-sources) to
     include AI Overviews and AI Mode.
 
 
@@ -550,7 +726,7 @@ April 30
     ### Expanding preferred sources to all languages where Google Search is available
 
 
-    **What** : Added that the [preferred sources feature](https://developers.google.com/search/docs/appearance/preferred-sources.md.txt)
+    **What** : Added that the [preferred sources feature](https://developers.google.com/search/docs/appearance/preferred-sources)
     is now available in all languages where Google Search is available,
     including new translated downloadable button assets.
 
@@ -698,7 +874,7 @@ January 30
     ### Adding preferred sources documentation
 
 
-    **What** : Added [preferred sources documentation](https://developers.google.com/search/docs/appearance/preferred-sources.md.txt)
+    **What** : Added [preferred sources documentation](https://developers.google.com/search/docs/appearance/preferred-sources)
     for website owners.
 
 
@@ -797,7 +973,7 @@ December 9
     ### Adding a section on smaller core updates
 
 
-    **What** : Added information to the [core updates documentation](https://developers.google.com/search/docs/appearance/core-updates.md.txt#how-long)
+    **What** : Added information to the [core updates documentation](https://developers.google.com/search/docs/ranking/core-updates.md.txt#how-long)
     about how Google continually makes updates to our search algorithms (including smaller core updates),
     and how that can affect your website.
 
@@ -1053,7 +1229,7 @@ June 16
     ### AI Mode is now counting towards totals in Search Console
 
 
-    **What** : Updated the [AI feature documentation](https://developers.google.com/search/docs/appearance/ai-features.md.txt)
+    **What** : Updated the [AI feature documentation](https://developers.google.com/search/docs/appearance/ai-features)
     to point to the [section about how AI Mode is counted](https://support.google.com/webmasters/answer/7042828#ai-mode&zippy=%2Ct%2Cai-mode)
     towards the overall search traffic in Search Console.
 
@@ -1145,7 +1321,7 @@ June 4
     **What** : Revamped our [documentation for sites with explicit content](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt)
     to make sure our guidance is up-to-date with Google Search policies and algorithmic protections.
     Among other updates, we introduced best practices for [moderating content and eliminating CSAM and non-consensual content](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#prevent-user-generated-harmful-content),
-    expanded documentation for [sharing video bytes](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#allow-googlebot-to-crawl),
+    expanded documentation for [sharing video bytes](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#allow-google-to-fetch),
     and added more guidance on
     [what to do if your site is incorrectly flagged as explicit](https://developers.google.com/search/docs/specialty/explicit/troubleshooting.md.txt).
 
@@ -1154,7 +1330,7 @@ June 4
     preferences around explicit content and minimizing access to violative explicit content. Also, the
     troubleshooting section has been separated for more clarity. Finally, Google Search is updating
     the ranking algorithms to more strongly affect the sites that host explicit videos but don't
-    [allow Googlebot to fetch those video files](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#allow-googlebot-to-crawl)
+    [allow Googlebot to fetch those video files](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#allow-google-to-fetch)
     (these sites may experience a significant drop in ranking, especially in Video mode).
 
 ### May 2025
@@ -1165,7 +1341,7 @@ May 21
     ### Adding documentation on AI features and using generative AI on your site
 
 
-    **What** : Added new documentation on [AI features and your site](https://developers.google.com/search/docs/appearance/ai-features.md.txt)
+    **What** : Added new documentation on [AI features and your site](https://developers.google.com/search/docs/appearance/ai-features)
     and [Google Search's guidance on using generative AI content on your website](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content.md.txt).
     Learn more in our
     [blog post on succeeding in Google's AI experiences on Search](https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search.md.txt).
@@ -1496,7 +1672,7 @@ November 19
 :
 
     ### Updated our Guide to [Google
-    Search ranking systems](https://developers.google.com/search/docs/appearance/ranking-systems-guide)
+    Search ranking systems](https://developers.google.com/search/docs/ranking/ranking-systems-guide)
 
 
     **What** : Brought over and expanded language from
@@ -1861,7 +2037,7 @@ August 15
     so it has clearer sections and includes information from other docs (such as [traffic drops](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops.md.txt)
     and the [self-assessment](https://developers.google.com/search/docs/fundamentals/creating-helpful-content.md.txt) guidance).
     Reduced duplication with the [helpful content FAQ](https://developers.google.com/search/help/helpful-content-faq)
-    and redirected that page. Moved the [helpful content system section](https://developers.google.com/search/docs/appearance/ranking-systems-guide.md.txt#helpful-content)
+    and redirected that page. Moved the [helpful content system section](https://developers.google.com/search/docs/ranking/ranking-systems-guide.md.txt#helpful-content)
     to the archived section of the ranking systems guide.
 
 
@@ -1920,7 +2096,7 @@ July 31
     **What** : Clarified how Google handles sites with a high proportion of
     sexually explicit non-consensual, fake imagery in our
     [spam policies](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#legal-removals) and
-    [ranking systems guide](https://developers.google.com/search/docs/appearance/ranking-systems-guide.md.txt#online-harassment-removals).
+    [ranking systems guide](https://developers.google.com/search/docs/ranking/ranking-systems-guide.md.txt#online-harassment-removals).
 
 July 24
 :
@@ -2592,7 +2768,7 @@ January 5
 
 ### December 2023
 
-- **December 19** : Further clarified how Google handles sites with a high proportion of non-consensual explicit imagery in our [spam policies](https://developers.google.com/search/docs/essentials/spam-policies.md.txt) and [ranking systems guide](https://developers.google.com/search/docs/appearance/ranking-systems-guide.md.txt).
+- **December 19** : Further clarified how Google handles sites with a high proportion of non-consensual explicit imagery in our [spam policies](https://developers.google.com/search/docs/essentials/spam-policies.md.txt) and [ranking systems guide](https://developers.google.com/search/docs/ranking/ranking-systems-guide.md.txt).
 - **December 18** : Added transcript of [December 2023 Google SEO Office Hours](https://developers.google.com/search/help/office-hours/2023/december.md.txt).
 - **December 14** : Updated the [Discussion Forum](https://developers.google.com/search/docs/appearance/structured-data/discussion-forum.md.txt) and [Q\&A page](https://developers.google.com/search/docs/appearance/structured-data/qapage.md.txt) documentation to explicitly clarify that author URLs are recommended.
 - **December 13** : Updated the [Organization](https://developers.google.com/search/docs/appearance/structured-data/organization.md.txt) documentation to explain that `telephone` and `email` can be specified at the Organization level besides `contactPoint`.
@@ -2609,7 +2785,7 @@ January 5
   - Added [course info structured data documentation](https://developers.google.com/search/docs/appearance/structured-data/course-info).
   - Added a best practice about [avoiding flight prices in title links](https://developers.google.com/search/docs/appearance/title-link.md.txt#flight-pages), as Google is less likely to show this information when generating title links for flight pages.
 - **November 14** : Since we received many questions about the Google Safety crawler over the past year, added it to the [list of Google crawlers](https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers#special-case-crawlers).
-- **November 8** : Updated the [reviews system documentation](https://developers.google.com/search/docs/appearance/reviews-system.md.txt) to explain that this system is being improved at a regular and ongoing pace.
+- **November 8** : Updated the [reviews system documentation](https://developers.google.com/search/docs/ranking/reviews-system.md.txt) to explain that this system is being improved at a regular and ongoing pace.
 - **November 1** : Added a recommendation to include time and timezone information in [Video structured data](https://developers.google.com/search/docs/appearance/structured-data/video.md.txt).
 
 ### October 2023
@@ -2627,7 +2803,7 @@ January 5
 
 - **September 29** : Added more explanation about [why Discover traffic may change over time](https://developers.google.com/search/docs/appearance/google-discover.md.txt#traffic-changes).
 - **September 28** : Added a new user agent token, [`Google-Extended`](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers#google-extended), which acts as a new control that web publishers can use to manage whether their sites help improve Bard and Vertex AI generative APIs, including future generations of models that power those products.
-- **September 27** : Clarified how Google handles sites with a high proportion of CSAM content in our [spam policies](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#legal-removals) and [ranking systems guide](https://developers.google.com/search/docs/appearance/ranking-systems-guide.md.txt#removals).
+- **September 27** : Clarified how Google handles sites with a high proportion of CSAM content in our [spam policies](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#legal-removals) and [ranking systems guide](https://developers.google.com/search/docs/ranking/ranking-systems-guide.md.txt#removals).
 - **September 26** :
   - Revamped two previously published blog posts into new documentation pages with tips to [debug drops in search traffic](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops.md.txt) and [improve SEO with a Search Console bubble chart](https://developers.google.com/search/docs/monitor-debug/bubble-chart-analysis.md.txt).
   - Merged two introductory Search Console articles into [one starter guide](https://developers.google.com/search/docs/monitor-debug/search-console-start.md.txt).
@@ -2759,8 +2935,8 @@ January 5
   - Added a list of currently supported languages for [video key moments](https://developers.google.com/search/docs/appearance/video.md.txt#key-moments).
   - Clarified the eligibility criteria for rich result appearance in the [General structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies.md.txt).
 - **November 21** :
-  - Added a new section on [Policy circumvention](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#policy-circumvention) and clarified our phrasing in the [Legal](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#copyright-removal-requests) and [personal information removals](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#online-harassment-removals) sections to align with definitions of those systems in the new [Guide to Google Search ranking systems](https://developers.google.com/search/docs/appearance/ranking-systems-guide.md.txt).
-  - Added a new [Guide to Google Search ranking systems](https://developers.google.com/search/docs/appearance/ranking-systems-guide.md.txt).
+  - Added a new section on [Policy circumvention](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#policy-circumvention) and clarified our phrasing in the [Legal](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#copyright-removal-requests) and [personal information removals](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#online-harassment-removals) sections to align with definitions of those systems in the new [Guide to Google Search ranking systems](https://developers.google.com/search/docs/ranking/ranking-systems-guide.md.txt).
+  - Added a new [Guide to Google Search ranking systems](https://developers.google.com/search/docs/ranking/ranking-systems-guide.md.txt).
 - **November 15** : Removed the [Mobile recharge Early Adoptors Program signup page](https://developers.google.com/search/docs/appearance/mobile-recharge), as we received enough signups.
 - **November 14** : Updated [Review Snippet structured data](https://developers.google.com/search/docs/appearance/structured-data/review-snippet.md.txt) to recommend using dot separators for decimal ratings. If you're currently using comma separators for decimal ratings in your markup, you'll still be eligible for review snippets. However, we recommend that you update your markup for a more accurate interpretation.
 - **November 9** : Clarified that it's fine to use JavaScript to insert [crawlable links](https://developers.google.com/search/docs/crawling-indexing/links-crawlable.md.txt) into pages.

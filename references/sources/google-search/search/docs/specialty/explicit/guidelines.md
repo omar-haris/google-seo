@@ -9,7 +9,7 @@ Google to more accurately categorize your site and ensure user preference regard
 content.
 
 > [!NOTE]
-> **Is your site being incorrectly flagged as explicit?** Check our [troubleshooting guide](https://developers.google.com/search/docs/specialty/explicit/troubleshooting) for more on how to confirm if your site has been incorrectly categorized and how to fix the issue.
+> **Is your site being incorrectly flagged as explicit?** Check our [troubleshooting guide](https://developers.google.com/search/docs/specialty/explicit/troubleshooting.md.txt) for more on how to confirm if your site has been incorrectly categorized and how to fix the issue.
 
 ## How Google handles explicit content in Search results
 
@@ -63,8 +63,8 @@ a signal to improve our results. In particular, regarding sexually explicit cont
 - **Explicit personal information removals** : We demote all pages from sites that receive a significant volume of personal removals of content involving [explicit personal imagery created or shared without consent](https://support.google.com/websearch/answer/6302812) or [explicit non-consensual fake content](https://support.google.com/websearch/answer/9116649).
 
 
-For more information on our ranking systems, check out our [removal-based demotion systems](https://developers.google.com/search/docs/appearance/ranking-systems-guide#removals)
-and [spam policies](https://developers.google.com/search/docs/essentials/spam-policies#other-behaviors-that-can-lead-to-demotion-or-removal).
+For more information on our ranking systems, check out our [removal-based demotion systems](https://developers.google.com/search/docs/ranking/ranking-systems-guide.md.txt#removals)
+and [spam policies](https://developers.google.com/search/docs/essentials/spam-policies.md.txt#other-behaviors-that-can-lead-to-demotion-or-removal).
 
 ## Best practices
 
@@ -73,12 +73,12 @@ By following these best practices, you not only help ensure that users see the r
 and foster a safer online environment for everyone, but also help ensure your target audience can
 find your content through Google Search.
 
-1. [Prevent user-generated harmful content on your platform](https://developers.google.com/search/docs/specialty/explicit/guidelines#prevent-user-generated-harmful-content).
-2. [Allow Google to fetch your video content files](https://developers.google.com/search/docs/specialty/explicit/guidelines#allow-google-to-fetch).
-3. [Allow Googlebot to crawl without age gate](https://developers.google.com/search/docs/specialty/explicit/guidelines#allow-googlebot-to-crawl).
-4. [Group explicit pages in a separate domain or subdomain](https://developers.google.com/search/docs/specialty/explicit/guidelines#group-explicit-pages).
-5. [Mark specific pages as explicit with metadata](https://developers.google.com/search/docs/specialty/explicit/guidelines#mark-specific-pages).
-6. [For ecommerce sites: label adult products in ecommerce feeds or markup](https://developers.google.com/search/docs/specialty/explicit/guidelines#label-adult-products).
+1. [Prevent user-generated harmful content on your platform](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#prevent-user-generated-harmful-content).
+2. [Allow Google to fetch your video content files](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#allow-google-to-fetch).
+3. [Allow Googlebot to crawl without age gate](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#allow-googlebot-to-crawl).
+4. [Group explicit pages in a separate domain or subdomain](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#group-explicit-pages).
+5. [Mark specific pages as explicit with metadata](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#mark-specific-pages).
+6. [For ecommerce sites: label adult products in ecommerce feeds or markup](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#label-adult-products).
 
 ### Prevent user-generated harmful content on your platform
 
@@ -105,18 +105,23 @@ Learn more about our content safety tools and [Google's commitment to fighting c
 ### Allow Google to fetch your video content files
 
 
-Allowing Googlebot to [fetch your video files](https://developers.google.com/search/docs/appearance/video#allow-fetch)
+Allowing Googlebot to [fetch your video files](https://developers.google.com/search/docs/appearance/video.md.txt#allow-fetch)
 enables Google to understand the video content and reduces the chance of exposing users to
 violative explicit content, such as CSAM and non-consensual explicit content.
 
 
 If you don't allow Google to fetch your video content files, Google can't run automated
 protections against [egregious violations such as CSAM](https://support.google.com/websearch/answer/10622781#zippy=%2Cchild-sexual-abuse-imagery-or-exploitation-material).
-Content that can't be fetched may pose a risk to our users, so Google may demote or filter such
-pages where the embedded video content is unavailable and our automated systems determine that
-the page may contain explicit content. Not allowing Googlebot to fetch your video files may
-significantly affect the ranking of your explicit pages on Google Search, and especially in Video
-mode.
+Content that can't be fetched may pose a risk to our users. When our automated systems determine
+that a page or site contains explicit content and the video files are unavailable to Googlebot,
+one or both of the following may happen:
+
+- Google may demote or filter individual pages whose embedded video content can't be fetched.
+- If your site hosts a significant amount of explicit video content and a substantial portion of those video files can't be fetched, Google may demote *all* explicit pages on your site---including non-video pages such as home pages, category pages, and galleries---because users visiting those pages can navigate to the site's videos.
+
+
+Not allowing Googlebot to fetch your video files may significantly affect the ranking of your
+explicit pages across Google Search, in both web and video results.
 
 > [!NOTE]
 > If you're concerned about exposing your video file too broadly, you can also verify if Googlebot requests to your server [really are from Google](https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot).
@@ -157,18 +162,18 @@ might not be explicit.
 
 
 Google has algorithms to automatically detect explicit pages, including text, images, and videos.
-While not necessary, adding metadata can be be a practical way for you to tag a few explicit pages
+While not necessary, adding metadata can be a practical way for you to tag a few explicit pages
 on your site or if you want to be sure that a particular page is filtered for SafeSearch users:
 
-- [Add metadata to pages with explicit content](https://developers.google.com/search/docs/specialty/explicit/guidelines#add-metadata).
-- [Use the `<video:family_friendly>` tag in your video sitemap](https://developers.google.com/search/docs/specialty/explicit/guidelines#use-video-family-friendly-tag).
+- [Add metadata to pages with explicit content](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#add-metadata).
+- [Use the `<video:family_friendly>` tag in your video sitemap](https://developers.google.com/search/docs/specialty/explicit/guidelines.md.txt#use-video-family-friendly-tag).
 
 #### Add metadata to pages with sexually explicit content
 
 
-To mark a particular page as explicit, add [rating markup](https://developers.google.com/search/docs/crawling-indexing/special-tags#rating)
+To mark a particular page as explicit, add [rating markup](https://developers.google.com/search/docs/crawling-indexing/special-tags.md.txt#rating)
 with the `adult` value either as a
-[`meta` tag](https://developers.google.com/search/docs/crawling-indexing/special-tags#rating) or an HTTP response header.
+[`meta` tag](https://developers.google.com/search/docs/crawling-indexing/special-tags.md.txt#rating) or an HTTP response header.
 We recommend adding this tag to any page with sexually explicit content.
 
 ```
@@ -199,6 +204,6 @@ If you're optimizing your product listings to appear in Google Shopping features
 are considered adult-oriented according to Google's
 [adult-oriented content policy](https://support.google.com/merchants/answer/12073010#res),
 label them in your Merchant Center feeds with the [`adult` attribute](https://support.google.com/merchants/answer/6324508)
-or with [`hasAdultConsideration`](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing#hasAdultConsideration)
+or with [`hasAdultConsideration`](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing.md.txt#hasAdultConsideration)
 structured data markup. This label doesn't affect your site's visibility in organic web search
 results.

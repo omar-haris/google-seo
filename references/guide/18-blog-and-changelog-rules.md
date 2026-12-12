@@ -56,8 +56,20 @@ These are official Google statements from the Search Central Blog and the docume
 - Avoid flight prices in titles. `og:title` can be used as a title-link source.
 - In BigQuery bulk exports, filter retired appearance fields with `IS NOT TRUE`, because they become NULL.
 
-**Ranking update timeline (Search Status Dashboard, as of 29 Nov 2026)**
+**December 2026 (copy refreshed 12 Dec 2026)**
+- **December 2026 spam update**: 8–9 Dec, global, all languages. The fifth spam update of 2026.
+- Search Console **API**: `searchanalytics.query` takes `"scope": "generativeAi"` for clicks, impressions and CTR from AI Overviews, AI Mode and Discover AI features (types `web`, web multimodal and `discover`; data from 18 May 2026; no position or query breakdown). Platform properties (YouTube, Instagram, TikTok, X; `siteUrl` prefix `sc-creator-profile:`) work in the Sites and Search Analytics APIs and in the BigQuery bulk export (9 Dec).
+- Search Console reports: **AI clicks and CTR** in the generative AI performance reports; **AI query groups with impression share** in the Insights report (rolling out to some properties first); generative AI data for platform properties; **property groups** for one view of a site and its social channels (1 Dec).
+- UK clicks from generative AI features carry `googsrc=ai-uk` on the landing URL (organic only; no effect on crawling or ranking). Don't let redirects strip it.
+- Preferred sources are now **favorites** across Search and Discover; the button label can be set with `data-label`.
+- Aggregator and supplier features (renamed from "units") and the ecosystem carousel can appear in AI Mode and AI Overviews.
+- Sites with a lot of explicit video whose files Googlebot can't fetch can be demoted on **all** explicit pages, in web and video results (9 Dec).
+- UGC Fresh Data Program: public creator profile pages are optional for forums and Q&A sites; unique creator attribution is still required (11 Dec).
+- The "AI features and your website" page was removed (redirects to the AI optimization guide). The ranking pages moved to `/search/docs/ranking/` (core updates, spam updates, ranking systems guide).
+
+**Ranking update timeline (Search Status Dashboard, as of 12 Dec 2026)**
 - 2026:
+  - **December 2026 spam update (8 Dec, done 9 Dec)**
   - **December 2026 core update (started 24 Nov 2026, still rolling out)**
   - November core update (10 Nov)
   - September spam update (24 Sep)
@@ -69,4 +81,5 @@ These are official Google statements from the Search Central Blog and the docume
   - February Discover core update (5 Feb)
 - 2025: December core (11 Dec), August spam (26 Aug), June core (30 Jun), March core (13 Mar).
 - 2024: December spam and December core, November core, August core, June spam, March spam and March core (the March core update took 45 days and introduced the three new spam policies).
+- 2022–2023 and the lengths of every update: `../06-ranking/search-status-dashboard-ranking-update-history.md`. Line up a drop date with `python3 scripts/ranking_updates.py --near <date>`.
 - Core updates usually take about 2 weeks to roll out. Always check the dashboard before diagnosing a drop. Wait for the rollout to finish, plus at least 1 week, before comparing.

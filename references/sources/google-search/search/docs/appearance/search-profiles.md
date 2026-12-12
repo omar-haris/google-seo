@@ -1,4 +1,6 @@
 <!-- source: https://developers.google.com/search/docs/appearance/search-profiles -->
+# Add a Search Profile Badge to Your Website | Google Search Central
+
 # Add a Search profile badge to your website
 
 
@@ -11,10 +13,12 @@ can add a badge to your website to help your audience find your Search profile.
 
 A [Search profile](https://support.google.com/websearch/answer/16904498)
 brings together your content from across the web and social platforms into a
-single destination on Google. When readers follow your Search profile, it makes
+single destination on Google. When readers add your Search profile to their
+[favorites](https://developers.google.com/search/docs/appearance/favorites.md.txt), it makes
 your content that's linked on your Search profile (such as your content on
 Instagram, TikTok, YouTube, X, Facebook, and your website) more likely to
-appear for your audience on [Google Discover](https://developers.google.com/search/docs/appearance/google-discover).
+appear for your audience on [Google Discover](https://developers.google.com/search/docs/appearance/google-discover.md.txt)
+and across Google Search.
 
 ## Add a Search profile badge to your website
 
@@ -27,7 +31,7 @@ adding a Search profile badge to your website:
 
        https://profile.google.com/@handle
 
-2. [**Download the Search profile badge assets**](https://developers.google.com/static/search/shared/search-profile-website-badges.zip) and follow [brand guidelines](https://developers.google.com/search/docs/appearance/search-profiles#follow-brand-guidelines-and-best-practices) when deciding where to place the badge on your site.
+2. [**Download the Search profile badge assets**](https://developers.google.com/static/search/shared/search-profile-website-badges.zip) and follow [brand guidelines](https://developers.google.com/search/docs/appearance/search-profiles.md.txt#follow-brand-guidelines-and-best-practices) when deciding where to place the badge on your site.
 3. **Add the following HTML snippet to your site:**
 
        <a href="https://profile.google.com/@example"
@@ -50,7 +54,7 @@ and best practices:
 - **Ensure accessible touch targets:** Keep the clickable target at least 48 × 48 dp on Android and 44 × 44 px on iOS and web.
 - **Preserve logo integrity:** If you're using the official assets from Google, don't stretch, distort, rotate, or alter the colors of the "Super G" icon and Search profile button.
 - **Avoid mixing and matching monochrome badges with colorful badges:** For example, if you're using monochrome for all icons, use the monochrome "G" icon.
-- **Maintain badge clarity:** If you want to use both the Search profile badge and [Preferred Sources badge](https://developers.google.com/search/docs/appearance/preferred-sources) together, use the higher emphasis Search profile button with the label for clarity and distinction from the Preferred Sources badge. Don't use the "Super G" icon for the Search profile paired with the Preferred Sources badge.
+- **Maintain badge clarity:** If you want to use both the Search profile badge and [Favorites badge](https://developers.google.com/search/docs/appearance/favorites.md.txt) together, use the higher emphasis Search profile button with the label for clarity and distinction from the Favorites badge. Don't use the "Super G" icon for the Search profile paired with the Favorites badge.
 
 ## Troubleshooting
 

@@ -1,5 +1,7 @@
 # AI features (AI Overviews, AI Mode)
 
+> **Retired 2 Dec 2026.** Google removed the "AI features and your website" page; it now redirects to the AI optimization guide (`../sources/google-search/search/docs/fundamentals/ai-optimization-guide.md`), which took over its content and added a section on controlling how content appears in generative AI features. Use that page as the source.
+
 Source: Google Search Central (developers.google.com/search, /crawling, Search Console Help, Search Central Blog), read page by page, Nov 2026.
 
 ## AI features (AI Overviews, AI Mode)

@@ -1,4 +1,4 @@
-<!-- source: https://developers.google.com/search/docs/appearance/ranking-systems-guide -->
+<!-- source: https://developers.google.com/search/docs/ranking/ranking-systems-guide -->
 # A Guide to Google Search Ranking Systems | Google Search Central
 
 # A guide to Google Search ranking systems
@@ -125,7 +125,7 @@ pages and match them to one another.
 We have systems to help ensure we are showing original content prominently in search results,
 [including original reporting](https://blog.google/products/search/original-reporting/),
 ahead of those who merely cite it. This includes support of a special
-[canonical markup](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
+[canonical markup](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls.md.txt)
 creators can use to help us better understand what is the primary page if a page has been
 duplicated in several places.
 
@@ -195,8 +195,8 @@ No one wants their email inbox filled with spam, which is why spam filters are s
 Search faces a similar challenge, because the internet includes huge amounts of spam that,
 if not dealt with, would prevent us from showing the most helpful and relevant results. We
 employ a range of [spam detection systems](https://www.google.com/search/howsearchworks/how-search-works/detecting-spam/),
-including [SpamBrain](https://developers.google.com/search/blog/2022/04/webspam-report-2021), to deal with
-content and behaviors that violate our [spam policies](https://developers.google.com/search/docs/essentials/spam-policies).
+including [SpamBrain](https://developers.google.com/search/blog/2022/04/webspam-report-2021.md.txt), to deal with
+content and behaviors that violate our [spam policies](https://developers.google.com/search/docs/essentials/spam-policies.md.txt).
 These systems are constantly [updated](https://developers.google.com/search/updates/spam-updates) to keep up
 with the latest ways that the spam threat evolves.
 
@@ -209,10 +209,10 @@ successor systems or made part of our core ranking systems.
 ### Helpful content system
 
 
-[Announced in 2022](https://developers.google.com/search/blog/2022/08/helpful-content-update) as the
+[Announced in 2022](https://developers.google.com/search/blog/2022/08/helpful-content-update.md.txt) as the
 "Helpful Content Update", this was a system designed to better ensure people see original, helpful content written by
 people, for people, in search results, rather than content made primarily to gain search engine
-traffic. In March 2024, it evolved and [became part of](https://developers.google.com/search/blog/2024/03/core-update-spam-policies)
+traffic. In March 2024, it evolved and [became part of](https://developers.google.com/search/blog/2024/03/core-update-spam-policies.md.txt)
 our core ranking systems, as our systems use a variety of signals and systems to
 present helpful results to users.
 
@@ -232,6 +232,15 @@ and given the nickname of the "Panda," it evolved and became part of our core ra
 ### Penguin system
 
 
-This was a system designed to combat link spam. [Announced in 2012](https://developers.google.com/search/blog/2012/04/another-step-to-reward-high-quality)
-and given the nickname of the "Penguin Update", it was [integrated](https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core)
+This was a system designed to combat link spam. [Announced in 2012](https://developers.google.com/search/blog/2012/04/another-step-to-reward-high-quality.md.txt)
+and given the nickname of the "Penguin Update", it was [integrated](https://developers.google.com/search/blog/2016/09/penguin-is-now-part-of-our-core.md.txt)
 into our core ranking systems in 2016.
+
+## Send feedback on these resources
+
+
+If you have feedback on these resources, you can let
+us know by clicking the **Send us feedback** button. We review submissions in aggregate to
+so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how
+individual sites or URLs rank in Google Search.
+<button class="button"> Send us feedback </button>

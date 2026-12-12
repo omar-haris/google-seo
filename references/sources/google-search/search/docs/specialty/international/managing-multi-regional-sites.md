@@ -1,6 +1,4 @@
 <!-- source: https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites -->
-# Managing Multi-Regional and Multilingual Sites | Google Search Central
-
 # Managing multi-regional and multilingual sites
 
 If your site offers different content to users in different languages, countries, or regions,
@@ -27,7 +25,7 @@ Google recommends using different URLs for each language version of a page rathe
 cookies or browser settings to adjust the content language on the page.
 
 If you use different URLs for different languages, use
-[`hreflang` annotations](https://developers.google.com/search/docs/specialty/international/localized-versions)
+[`hreflang` annotations](https://developers.google.com/search/docs/specialty/international/localized-versions.md.txt)
 to help Google Search results link to the correct language version of a page.
 
 If you prefer to dynamically change content or reroute the user based on language settings,
@@ -53,6 +51,15 @@ a single language (as often happens on pages featuring user-generated content) c
 bad user experience if the same content appears multiple times in search results with various
 boilerplate languages.
 
+### Accented characters and searcher language
+
+
+When a query contains words that can be spelled with or without accented
+characters (for example, Mexico and
+México), Google Search considers pages using
+either form, applying language-specific rules based on the searcher's
+language settings.
+
 ### Let the user switch the page language
 
 If you have multiple versions of a page:
@@ -77,7 +84,7 @@ expense of results in other locales or languages.
 
 - **Page or site level:** Use [locale-specific
   URLs for your site or page](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites#locale-specific-urls).
-- **Page level:** [Use `hreflang` or sitemaps](https://developers.google.com/search/docs/specialty/international/localized-versions) to tell Google which pages apply to which locations or languages.
+- **Page level:** [Use `hreflang` or sitemaps](https://developers.google.com/search/docs/specialty/international/localized-versions.md.txt) to tell Google which pages apply to which locations or languages.
 
 Remember that geotargeting isn't an exact science, so it's important to consider users who
 land on the "wrong" version of your site. One way to do this could be to show links on all
@@ -90,20 +97,61 @@ pages for users to select their region and/or language of choice.
 
 Consider using a URL structure that makes it easy to geotarget your site, or parts of it, to
 different regions. The following table describes your options:
+URL structure options **Country-specific domain**
 
-| URL structure options ||
-|---|---|
-| **Country-specific domain** `example.de` | |---|---| | **Pros:** - Clear geotargeting - Server location irrelevant - Easy separation of sites | **Cons:** - Expensive (can have limited availability) - Requires more infrastructure - Strict ccTLD requirements (sometimes) - Can only target a single country | |
-| **Subdomains with gTLD** `de.example.com` | |---|---| | **Pros:** - Easy to set up - Allows different server locations - Easy separation of sites | **Cons:** - Users might not recognize geotargeting from the URL alone (is "de" the language or country?) | |
-| **Subdirectories with gTLD** `example.com/de/` | |---|---| | **Pros:** - Easy to set up - Low maintenance (same host) | **Cons:** - Users might not recognize geotargeting from the URL alone - Single server location - Separation of sites harder | |
-| **URL parameters** `site.com?loc=de` | |---|---| | Not recommended. | **Cons:** - URL-based segmentation difficult - Users might not recognize geotargeting from the URL alone | |
+
+`example.de`
+**Pros:**
+
+- Clear geotargeting
+- Server location irrelevant
+- Easy separation of sites
+**Cons:**
+
+- Expensive (can have limited availability)
+- Requires more infrastructure
+- Strict ccTLD requirements (sometimes)
+- Can only target a single country
+**Subdomains with gTLD**
+
+
+`de.example.com`
+**Pros:**
+
+- Easy to set up
+- Allows different server locations
+- Easy separation of sites
+**Cons:**
+
+- Users might not recognize geotargeting from the URL alone (is "de" the language or country?)
+**Subdirectories with gTLD**
+
+
+`example.com/de/`
+**Pros:**
+
+- Easy to set up
+- Low maintenance (same host)
+**Cons:**
+
+- Users might not recognize geotargeting from the URL alone
+- Single server location
+- Separation of sites harder
+**URL parameters**
+
+
+`site.com?loc=de`
+Not recommended. **Cons:**
+
+- URL-based segmentation difficult
+- Users might not recognize geotargeting from the URL alone
 
 ### How does Google determine a target locale?
 
 Google relies on a number of signals to determine the best target audience for a page:
 
-- **Country-code top-level domain names** (ccTLDs). These are tied to a specific country (for example .de for Germany, .cn for China), and therefore provide a strong signal to both users and search engines that your site is explicitly intended for a certain country. Some countries have restrictions on who can use ccTLDs, so be sure to do your research first. We also treat some vanity ccTLDs (such as .tv and .me) as gTLDs, as we've found that users and website owners frequently see these as being more generic than country-targeted. See [Google's list of gTLDs](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites#generic-domains).
-- [**`hreflang` statements**](https://developers.google.com/search/docs/specialty/international/localized-versions), whether in tags, headers, or sitemaps.
+- **Country-code top-level domain names** (ccTLDs). These are tied to a specific country (for example .de for Germany, .cn for China), and therefore provide a strong signal to both users and search engines that your site is explicitly intended for a certain country. Some countries have restrictions on who can use ccTLDs, so be sure to do your research first. We also treat some vanity ccTLDs (such as .tv and .me) as gTLDs, as we've found that users and website owners frequently see these as being more generic than country-targeted. See [Google's list of gTLDs](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites.md.txt#generic-domains).
+- [**`hreflang` statements**](https://developers.google.com/search/docs/specialty/international/localized-versions.md.txt), whether in tags, headers, or sitemaps.
 - **Server location (through the IP address of the server).** The server location is often physically near your users and can be a signal about your site's intended audience. Some websites use distributed content delivery networks (CDNs) or are hosted in a country with better webserver infrastructure, so it is not a definitive signal.
 - **Other signals.** Other signals to identify the intended audience of your site can include local addresses and phone numbers on the pages, the use of local language and currency, links from other local sites, or signals from your [Business Profile](https://www.google.com/business/) (where available).
 
@@ -117,8 +165,8 @@ Google relies on a number of signals to determine the best target audience for a
 If you provide similar or duplicate content on different URLs in the same language as part of
 a multi-regional site (for instance, if both `example.de/` and `example.com/de/`
 show similar German language content), pick a preferred version and use the
-[`rel="canonical"` element](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
-and [`hreflang`](https://developers.google.com/search/docs/specialty/international/localized-versions)
+[`rel="canonical"` element](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls.md.txt)
+and [`hreflang`](https://developers.google.com/search/docs/specialty/international/localized-versions.md.txt)
 tags to make sure that the correct language or regional URL is served to searchers.
 
 ### Generic top-level domains
