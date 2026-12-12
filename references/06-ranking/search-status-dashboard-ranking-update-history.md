@@ -15,3 +15,22 @@ prints the feed and the updates near a given date. All times US/Pacific on the d
 - Spam updates per year: 2022: 2 (one link spam) · 2023: 1 · 2024: 3 · 2025: 1 · **2026: 5**.
 - Core updates usually take about 2 weeks (up to 45 days). Spam updates in 2026 took from under a day to 15 days.
 - Before diagnosing a drop: check the dashboard, wait for the rollout to finish plus at least a week, then compare.
+
+## What the announcements said (each update's dashboard page, read 12 Dec 2026)
+- **Spam updates**: from Dec 2024 on, each "applies globally and to all languages". The **October 2023 spam update**
+  "improves our coverage in many languages, including Turkish, Vietnamese, Indonesian, Hindi, Chinese". October and
+  December 2022: "global and affects all languages". The December 2022 one was a **link spam** update.
+- **Core updates**: usually "may take up to 2 weeks"; March and August 2024 "up to a month"; June and December 2025
+  "up to 3 weeks". December 2026 was **pre-announced** (24 Nov) and "focuses on multiple improvements to how our systems
+  understand and rank relevant content (including for longer and more complex questions), as well as improving
+  personalized results for people who have personalization turned on".
+- **Helpful content updates** (Aug 2022, Dec 2022, Sep 2023) "improve our classifier"; the system later became part of
+  core ranking (2024).
+- **Reviews updates**: April 2023 extended the system to reviews of "products, services, and things". After November
+  2023: "as the reviews system is now being improved at a regular and ongoing pace, we will no longer be posting about
+  future updates on the status dashboard". A reviews-related drop can happen with no dashboard entry.
+- **Discover**: the February 2026 Discover core update started with English-language users in the US. In October 2023 a
+  bug applied the core update wrongly to Discover; it was fixed on 31 Oct 2023 and "some sites may see an increase in
+  Discover-related traffic".
+- **Bugs, not updates**: "Ranking is experiencing an ongoing issue" (5–31 Oct 2023, the Discover bug above; 15–20 Aug 2024, "unrelated to the
+  ongoing core update rollout") and a serving issue on 25 Feb 2026. A drop on those days can be Google's bug.

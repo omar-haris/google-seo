@@ -1,7 +1,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-7C83FF" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Claude%20Code-skill-7C83FF" alt="Claude Code skill">
-  <img src="https://img.shields.io/badge/Google%20pages-2%2C380-4ADE80" alt="2,380 Google pages">
+  <img src="https://img.shields.io/badge/Google%20pages-2%2C411-4ADE80" alt="2,411 Google pages">
   <a href="https://github.com/omar-haris/google-seo/stargazers"><img src="https://img.shields.io/github/stars/omar-haris/google-seo?style=flat&color=F5B841" alt="GitHub stars"></a>
 </p>
 
@@ -46,7 +46,7 @@ Three layers. The agent reads only what the task needs.
 |---|---|---|
 | `SKILL.md` | The two modes (build, audit and fix), a routing table, the rules for answering | about 100 lines |
 | `references/guide/` | The rules in short form, 20 topics | 20 files |
-| `references/sources/` | Google's own pages, word for word, with an index that gives each page's size | 2,380 pages |
+| `references/sources/` | Google's own pages, word for word, with an index that gives each page's size | 2,411 pages |
 
 When a short rule and a Google page disagree, the Google page wins.
 

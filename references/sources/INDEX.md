@@ -2,10 +2,10 @@
 
 Every page below is a copy of the publisher's own page. Open an index file to find a page,
 or Grep `references/sources/` for a keyword. Sizes are approximate tokens.
-Total: 2549 pages.
+Total: 2620 pages.
 
 ## Google Search Central and Crawling docs (developers.google.com/search, /crawling)
-Folder: `references/sources/google-search/` (2002 pages)
+Folder: `references/sources/google-search/` (2032 pages)
 
 - `index/blog-2005.md` — 32 pages, ~18159 tokens
 - `index/blog-2006.md` — 83 pages, ~49907 tokens
@@ -32,17 +32,18 @@ Folder: `references/sources/google-search/` (2002 pages)
 - `index/blog-authors.md` — 83 pages, ~12536 tokens
 - `index/blog-hub.md` — 1 pages, ~384 tokens
 - `index/crawling.md` — 23 pages, ~43278 tokens
-- `index/docs-appearance.md` — 37 pages, ~57347 tokens
+- `index/docs-appearance.md` — 36 pages, ~56897 tokens
 - `index/docs-crawling-indexing.md` — 41 pages, ~88349 tokens
 - `index/docs-essentials.md` — 3 pages, ~11015 tokens
 - `index/docs-fundamentals.md` — 12 pages, ~36560 tokens
 - `index/docs-monitor-debug.md` — 16 pages, ~33340 tokens
-- `index/docs-ranking.md` — 7 pages, ~10406 tokens
+- `index/docs-ranking.md` — 8 pages, ~11224 tokens
 - `index/docs-specialty.md` — 15 pages, ~26697 tokens
 - `index/docs-structured-data.md` — 38 pages, ~289130 tokens
 - `index/search-apis.md` — 15 pages, ~17448 tokens
 - `index/search-blog.md` — 1 pages, ~432 tokens
 - `index/search-case-studies.md` — 13 pages, ~11967 tokens
+- `index/search-console-api.md` — 30 pages, ~35528 tokens
 - `index/search-docs.md` — 1 pages, ~1146 tokens
 - `index/search-events.md` — 4 pages, ~10916 tokens
 - `index/search-help.md` — 26 pages, ~88383 tokens
@@ -52,9 +53,14 @@ Folder: `references/sources/google-search/` (2002 pages)
 - `index/search-updates.md` — 1 pages, ~52656 tokens
 
 ## Search Console Help (support.google.com/webmasters)
-Folder: `references/sources/search-console-help/` (168 pages)
+Folder: `references/sources/search-console-help/` (171 pages)
 
-- `index/search-console-help.md` — 168 pages, ~295772 tokens
+- `index/search-console-help.md` — 171 pages, ~302360 tokens
+
+## Other Google pages, local only: help pages the Search docs link to (Web Search help, Merchant Center...), How Search Works, blog.google posts, the rater guidelines text
+Folder: `references/sources/google-help-other/` (38 pages)
+
+- `index/google-help-other.md` — 38 pages, ~164571 tokens
 
 ## Chrome for Developers: Lighthouse, CrUX, Modern Web Guidance (developer.chrome.com)
 Folder: `references/sources/chrome/` (339 pages)

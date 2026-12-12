@@ -15,7 +15,7 @@ import sys
 SOURCES = {
     "google-search": "Google Search Central and Crawling docs (developers.google.com/search, /crawling)",
     "search-console-help": "Search Console Help (support.google.com/webmasters)",
-    "google-help-other": "Other Google help pages the Search docs link to (Merchant Center, Business Profile, Web Search help...)",
+    "google-help-other": "Other Google pages, local only: help pages the Search docs link to (Web Search help, Merchant Center...), How Search Works, blog.google posts, the rater guidelines text",
     "chrome": "Chrome for Developers: Lighthouse, CrUX, Modern Web Guidance (developer.chrome.com)",
     "web-dev": "web.dev: Core Web Vitals and pages the Search docs link to",
 }
@@ -33,6 +33,8 @@ def group(source, rel):
             return "docs-" + area
         if p[0] == "crawling":
             return "crawling"
+        if p[0] in ("webmaster-tools", "webmaster-tools.md"):
+            return "search-console-api"
         return "search-" + (p[1].replace(".md", "") if len(p) > 1 else "hub")
     if source == "chrome":
         if "modern-web-guidance" in p:

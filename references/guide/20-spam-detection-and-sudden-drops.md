@@ -8,8 +8,11 @@ Sources (under `references/sources/google-search/search/` unless marked): `docs/
 the webspam reports in `blog/2016/05`, `2017/04`, `2018/06`, `2019/03`, `2020/06`, `2021/04`, `2022/04`, `2023/04`,
 `blog/2024/03/core-update-spam-policies.md`, the How Search Works page
 https://www.google.com/search/howsearchworks/how-search-works/detecting-spam/ (notes in
-`../03-spam-policies-penalties/how-google-detects-spam.md`) and the Search Status Dashboard
-(`../06-ranking/search-status-dashboard-ranking-update-history.md`).
+`../03-spam-policies-penalties/how-google-detects-spam.md`, with the blog.google spam posts), the Search Status
+Dashboard and each update's announcement (`../06-ranking/search-status-dashboard-ranking-update-history.md`), the
+rater guidelines of 10 Dec 2026 (`../03-spam-policies-penalties/search-quality-rater-guidelines-relevant-to-ai-demotion.md`)
+and the Search Console API (`../09-monitoring-debugging/search-console-api.md`). Every link on the pages this file
+started from, and where the skill covers it: `../03-spam-policies-penalties/spam-sources-link-map.md`.
 
 ### 20.1 How Google finds spam (Google's own words)
 - **Scale.** "Our systems find 40 billion spammy pages every day" (How Search Works; the same number is in the 2020
@@ -33,6 +36,15 @@ https://www.google.com/search/howsearchworks/how-search-works/detecting-spam/ (n
   models, our spam-fighting systems are able to … [identify] subtle patterns and connections that might indicate
   spammy sites **even when the sites might appear legitimate at first glance**" (How Search Works). A site that looks
   normal to its owner is no proof that the systems see it as normal.
+- **It looks at behaviour, not only words.** "A low quality page might include the right words and phrases … so our
+  language systems wouldn't be able to detect unhelpful pages from content alone. The telltale signs of spam are in
+  the behavioral tactics used" (blog.google, "Why keeping spam out of Search is so important", 2020). When reviewers
+  find spam that slipped through, Google improves detection "so that we catch the particular case and automatically
+  detect many other similar cases overall": one reviewed site can teach the system to catch the sites that look like it.
+- **Raters look at the site, not one page.** The Dec 2026 rater guidelines: "Creating an abundance of content with
+  little effort or originality with no editing or manual curation is often the defining attribute of spammy
+  websites", rated Lowest "when you strongly suspect scaled content abuse after looking at several pages on the
+  website", whether or not AI made it.
 - **Google's own tools are watched too.** Spammers who verified hacked sites in Search Console and used Request
   Indexing to push spam were caught by AI that flags suspicious verifications (2020). Indexing API submissions go
   through spam detection, and quota abuse can get access revoked.
@@ -52,9 +64,9 @@ https://www.google.com/search/howsearchworks/how-search-works/detecting-spam/ (n
 | 2021 | SpamBrain 6×, link spam update, scams −40%, harassment and exploitative removal sites, product reviews |
 | 2022 | SpamBrain 5×, crawl-time detection, link spam 50×, hacked 10×, scams −50% in all languages, spam policies rewritten (Search Essentials). Feb 2023: AI-generated content guidance |
 | 2023 | October spam update, helpful content update (September), reviews updates |
-| 2024 | March: **three new policies** (expired domain abuse, scaled content abuse, site reputation abuse) with a spam update and a 45-day core update. Spam updates in June and December |
-| 2025 | August spam update (27 days) |
-| 2026 | **Five spam updates** (24 Mar, 24 Jun, 18 Aug, 24 Sep, 8 Dec), back button hijacking enforced from 15 June, spam policies cover generative AI responses, site reputation change for the EEA (30 Aug) |
+| 2024 | March: **three new policies** (expired domain abuse, scaled content abuse, site reputation abuse) with a spam update and a 45-day core update aimed at "sites created primarily to match very specific search queries"; Google measured **45% less low-quality, unoriginal content** afterwards. Spam updates in June and December |
+| 2025 | August spam update (27 days). AI additions to scam systems stop "hundreds of millions" of scammy results a day (May). The European Commission opens an investigation of the site reputation policy; Google defends it (Nov) |
+| 2026 | **Five spam updates** (24 Mar, 24 Jun, 18 Aug, 24 Sep, 8 Dec), back button hijacking enforced from 15 June, spam policies cover generative AI responses, site reputation change for the EEA (30 Aug). Dec: scam rings plant fake helpline numbers and hidden PDFs on **compromised third-party subpages**; Search and Safe Browsing detect them in real time. New rater guidelines (10 Dec): fake dates rated Low or Lowest |
 The line runs straight from "thin, scraped content" (2015) to "auto-generated content" (2019–2020) to **scaled content
 abuse "no matter how it's created"** (2024). Mass-produced pages have been a named target for ten years. AI only made
 them cheaper to produce.
@@ -82,7 +94,9 @@ Find which of these it is before changing anything.
 | **Core ranking re-evaluation** (site-wide signals and classifiers, `core-updates.md`) | Positions slide, mostly at a core update. Some impressions remain | Dashboard dates, positions by query |
 | **Index shrinking** | The number of indexed pages falls. "Crawled – currently not indexed", "Duplicate, Google chose different canonical", soft 404 | Page Indexing report, trend over time |
 | **Googlebot blocked while people are not** (WAF, bot protection, "block AI bots" switches, rate limits, free-tier caps) | 403/429/5xx or challenge pages for Googlebot only. Pages drop out over days to weeks | Crawl Stats > Host status and responses, CDN/WAF logs, URL Inspection live test |
-| **Hacked or injected spam** shown only to Google (cloaking) | Strange titles or languages in results, unknown URLs | `site:` with spam words, Security Issues, URL Inspection rendered HTML |
+| **Hacked or injected spam** shown only to Google (cloaking) | Strange titles or languages in results, unknown URLs. Scam rings also plant hidden PDFs and pages with fake helpline numbers on compromised subpages (scams advisory, Dec 2026) | `site:` with spam words and `site:domain filetype:pdf`, Security Issues, URL Inspection rendered HTML |
+| **A Google bug** | The drop matches a "Ranking is experiencing an ongoing issue" or serving incident on the dashboard (Oct 2023, Aug 2024, Feb 2026) | `ranking_updates.py`, dashboard history |
+| **Reviews system** | Review or "best X" pages fell with no dashboard entry: since Nov 2023 reviews updates are no longer announced | Pages hit are review pages |
 | **Discover traffic ended** | The "traffic" was Discover, which is volatile and has its own core updates | Performance report > Discover |
 | **Demand or results page changed** | Impressions fell for the whole topic, or the SERP added features | Google Trends, the queries themselves |
 | **Early rankings settling** | Google's documents do not describe a "honeymoon". SEO practitioners often see new pages rank for a short time and then settle. Treat this as **industry observation**, and rule out every cause above first | |
@@ -99,15 +113,38 @@ lost a search feature; fewer or worse sites link to you; a ranking or reporting 
 3. **Manual Actions and Security Issues reports.** If either has an entry, follow `16-risk-register-…`.
 4. **Indexing.** URL Inspection on 5–10 key URLs: indexed or not, Google-selected canonical equal to yours, live test
    returns 200 with the full content in the rendered HTML. Page Indexing report: indexed count over time and the reasons.
+   For many URLs, the URL Inspection API checks up to 2,000 a day per property; count the results by `verdict`,
+   `coverageState`, `pageFetchState` and canonical mismatch (`../09-monitoring-debugging/search-console-api.md`).
 5. **Crawling.** Crawl Stats: host status, responses by day (403, 429, 5xx), response time. Check CDN/WAF logs for
    verified Googlebot requests that were challenged or refused.
 6. **Brand test** (an industry heuristic, not in Google's documents): search the exact site name and domain. If the
    site is indexed but missing even for its own name, suspect a site-level spam or quality judgement. If it ranks for
-   its name but for nothing else, suspect page-level quality or relevance.
-7. **Content audit** against the spam policies and the patterns in 20.5, page type by page type.
+   its name but for nothing else, suspect page-level quality or relevance. Where Search Console has the branded
+   queries filter (from 21 Feb 2026, enough volume only), compare branded and non-branded impressions before and after.
+7. **Content audit** against the spam policies and the patterns in 20.5, page type by page type. Check for copying the
+   way raters do: paste a few sentences from each page type into Google, with and without quotes. If the same text, or
+   a light rewrite of it, is on other sites, the page adds nothing.
 8. **Decide.** Technical → fix and ask for a recrawl. Manual action → fix every page, then a reconsideration request.
    Algorithmic spam → remove or rework the violating content, then wait months. Core → improve the whole site.
    There is **no reconsideration request for an algorithmic drop**: nothing exists to reconsider.
+
+### 20.4b What real cases look like (Search Central Help Community, Oct–Dec 2026)
+These are owners' reports and volunteer Product Expert replies, **not Google statements**. They show the shape of the
+problem and are useful for matching symptoms. Threads: https://support.google.com/webmasters/thread/481022447,
+…/481059048, …/481080879, …/480741132, …/480943361, …/481019435, …/481070886.
+
+| Case | What happened | What the replies pointed to |
+|---|---|---|
+| New domain, 866 template pages in its first week, built with an AI assistant from official data | Ranked at positions 5–15 for days; on the day the December 2026 spam update finished, impressions fell from ~3,500 to 40 a day. Pages still indexed; the site no longer showed for its own domain name | 203 county pages restated one facility page each (doorway); 84 thin test pages. Reply: remove or 301 such pages rather than keep them noindexed and linked; "On a one-week-old domain with 800+ templated pages there are very few other signals to balance that pattern, so it stands out more"; expect months |
+| Directory of 126,000 firms from public records, launched June | Bulk-indexed in September, about seven weeks of traffic, then a one-day drop with no announced update. Every page Google recrawled after that went to "Crawled – currently not indexed", whatever its content; the indexed count shrank like a remainder | Reply: fits a site-wide quality reassessment of templated pages that add little beyond the public sources (scaled content abuse). Index a smaller set that is clearly better than the sources; check the host firewall (Vercel) for challenges to verified bots |
+| Local business moved WordPress → Next.js | Blocked `/_next/static/` in robots.txt and hid content at `opacity: 0` until JS ran; added town pages; drop of 80% on the day the August 2026 spam update finished; no recovery after the technical fix | Reply: keyword stuffing in every H1, and the location pages read as doorway pages |
+| Affiliate site built "with substantial AI assistance" | Manual action "Major spam problems", whole site; three reconsideration requests rejected. The owner reports that Google's first rejection cited doorway pages, "maximising search footprint" and insufficient unique value | Reply: removing isolated elements is not enough; ask of each page "if you remove the affiliate links, does the page still offer value?" |
+| Several established sites (affiliate, video) | Whole site, including brand queries, gone for about a week, then back within minutes with no change by the owner | Unexplained in the threads; owners suspect a serving problem. Check the dashboard for incidents, keep evidence, and avoid big changes in the first days |
+
+**Signatures to look for**, by our reading of these cases: (1) a new domain with hundreds of template pages published
+at once; (2) traffic for weeks, then a one-day fall, often on the day a spam update finishes; (3) pages still
+indexed but missing even for the brand name; (4) after the fall, every recrawled page moves to "Crawled – currently
+not indexed". Signatures 1–4 together point to a site-wide spam or quality judgement, not a technical fault.
 
 ### 20.5 Patterns in AI-built sites that match the spam policies
 These are the shapes the policies and rater guidelines name. They are easy to produce by accident when an AI agent
@@ -115,7 +152,8 @@ builds a whole site at once.
 
 | Pattern | Policy or system | Fix |
 |---|---|---|
-| Hundreds of pages at launch from one template with one word changed (cities, "best X for Y", glossaries, comparisons, tool pages) | Scaled content abuse, doorway abuse | Keep only pages that give something unique. Merge, noindex or remove the rest |
+| Hundreds of pages at launch from one template with one word changed (cities, "best X for Y", glossaries, comparisons, tool pages) | Scaled content abuse ("pages that pretend to have answers to popular searches but fail to deliver helpful content", March 2024), doorway abuse, core ranking ("sites created primarily to match very specific search queries") | Keep only pages that give something unique. Merge, noindex or remove the rest |
+| "Last updated" dates bumped, or pages re-dated, with no real change | Rater guidelines Dec 2026 §9.4: fake dates rated Low or Lowest | Change the date only when the content really changes |
 | Rewrites or summaries of top-ranking pages with nothing new | Scaled content abuse, scraping. Raters: Lowest when "all or almost all" main content is AI-generated with little effort | Add first-hand data, tests, original photos, real expertise |
 | Several of your own sites built from the same template and text, linking to each other | "Creating multiple sites with the intent of hiding the scaled nature of the content", link schemes (excessive cross-linking) | One strong site per subject. No network of linked sites |
 | Invented authors, AI headshots, fake credentials, testimonials or reviews; `AggregateRating` with no real reviews | Deception, review snippet guidelines (no fake reviews), structured data manual action | Real people and real reviews only. Remove the markup otherwise |
@@ -164,6 +202,8 @@ C5, C6, C7, C9, C12, E3. Also:
   broader action.
 - Push URLs through Request Indexing or the Indexing API again and again.
 - Buy links or "authority" to make up for the loss, or disavow everything without looking.
-- Change dates or run AI paraphrases over pages and call it an update.
+- Change dates or run AI paraphrases over pages and call it an update. The Dec 2026 rater guidelines rate "pages with
+  fake dates that trick readers into thinking old content is new" Low or Lowest, and say updating a page often does not
+  make it High quality.
 - Delete everything and relaunch the same content on a fresh domain.
 - File a reconsideration request without a manual action. There is nothing to reconsider.

@@ -53,5 +53,5 @@
 6. Pages for every fan-out or long-tail variant (doorway and scaled content abuse).
 7. AI-generated product schema or FAQ content that isn't visible on the page, or doesn't match it (structured data manual action).
 8. Unreviewed AI health or finance advice (harmfully misleading; YMYL Lowest; medical-content policy).
-9. Bumping dates or "refreshing" with AI paraphrases and no substantial change (search-engine-first content).
+9. Bumping dates or "refreshing" with AI paraphrases and no substantial change (search-engine-first content). The rater guidelines of 10 Dec 2026 rate "pages with fake dates" Low or Lowest (§9.4).
 10. Letting AI chatbots or UGC tools publish indexable pages without moderation (UGC spam; third-party spam manual action). Noindex those by default.

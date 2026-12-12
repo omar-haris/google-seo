@@ -63,7 +63,7 @@ Hacked: Malware / Code injection / Content injection / URL injection; Deceptive 
 - **Policy circumvention**: spinning up new subdomains, directories or domains to keep violating. The result is broader removal and loss of features such as Top Stories and Discover.
 - **Things that are not penalties**: duplicate content within your own site, 404s, low word count, missing structured data, the TLD, buying ads, competitors linking spam to you (Google works to stop negative SEO from hurting you), and missing E-E-A-T labels.
 
-### What quality raters label "Lowest" or "Low" (rater guidelines, 11 Sept 2025)
+### What quality raters label "Lowest" or "Low" (rater guidelines, 10 Dec 2026)
 Raters don't change rankings directly, but their labels show what the systems are designed to demote.
 - **Lowest**:
   - A harmful or deceptive purpose, or a page that exists only to benefit its owner.
@@ -74,6 +74,8 @@ Raters don't change rankings directly, but their labels show what the systems ar
   - No ownership or responsibility information on YMYL pages.
   - A very negative reputation, harmfully misleading claims (against expert consensus), or scams.
   - **Expired domain abuse** (spotted through Internet Archive ownership or topic changes), site reputation abuse (including white-label coupons, or an established site expanding into a new topic mainly with freelance content), and **scaled content abuse**. Scaled abuse is rated Lowest even when the creation method can't be confirmed.
+  - **Pages with fake dates** that make old content look new, and outdated information that could harm (old medical advice shown as current): rated Low or Lowest (new in Dec 2026, §9.4).
+  - Scaled content abuse is judged "after looking at several pages on the website": the pattern across the site, not one page.
 - **Low**:
   - Inadequate effort; slightly misleading titles (for example, implying a confirmed release date).
   - Ads or extra content that significantly distract (sticky ads that are hard to close, interstitials demanding an app download). A single easy-to-close pop-up is usually fine.
@@ -81,3 +83,5 @@ Raters don't change rankings directly, but their labels show what the systems ar
   - Not enough information about the site or creator (transaction sites need contact and customer-service details).
   - Exaggerated claims of expertise; reviewers who never used the product.
   - "Best" lists summarised from other people's reviews; reposts without commentary.
+  - **Mildly misleading main content**, such as clearly exaggerated product claims (new in Dec 2026, §5.2.3).
+- Updating a page often does not make it High quality, and a page that is never updated is not automatically Low (§9.4).

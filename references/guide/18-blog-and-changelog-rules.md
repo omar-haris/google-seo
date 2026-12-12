@@ -65,7 +65,9 @@ These are official Google statements from the Search Central Blog and the docume
 - Aggregator and supplier features (renamed from "units") and the ecosystem carousel can appear in AI Mode and AI Overviews.
 - Sites with a lot of explicit video whose files Googlebot can't fetch can be demoted on **all** explicit pages, in web and video results (9 Dec).
 - UGC Fresh Data Program: public creator profile pages are optional for forums and Q&A sites; unique creator attribution is still required (11 Dec).
-- The "AI features and your website" page was removed (redirects to the AI optimization guide). The ranking pages moved to `/search/docs/ranking/` (core updates, spam updates, ranking systems guide).
+- **Search Quality Rater Guidelines, new version of 10 Dec 2026**: pages with fake dates that make old content look new, and outdated information that could harm, are rated Low or Lowest (new §9.4); mildly misleading content (§5.2.3); scaled content abuse is judged "after looking at several pages on the website". Raters do not change rankings directly; the guidelines show what Google's systems aim for.
+- Scams advisory (blog.google, Dec 2026): scam rings plant fake helpline numbers and hidden PDFs on compromised subpages of legitimate sites. Check your own site with `site:` and `filetype:pdf` searches.
+- The "AI features and your website" page was removed (redirects to the AI optimization guide). The ranking pages moved to `/search/docs/ranking/` (core updates, spam updates, ranking systems guide, reviews system). "Aggregator features" became "Regional differences in Search experience" (`overview-regional-differences`).
 
 **Ranking update timeline (Search Status Dashboard, as of 12 Dec 2026)**
 - 2026:

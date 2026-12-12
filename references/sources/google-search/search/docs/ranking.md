@@ -7,7 +7,7 @@ The Google Search ranking hub is your central place to learn how Google ranks se
 
 ## Our principles for ranking results
 
-We rank all types of results based on their usefulness to the user's query. We don't design our ranking systems or AI models to favor any specific site's interests, and we [never accept payment](https://www.google.com/search/howsearchworks/our-approach/honest-results/) to rank web pages higher in organic search results. Every part of our system is guided by three principles. [Read our ranking principles](http://developers.google.com/search/docs/ranking/principles-for-ranking-results)
+We rank all types of results based on their usefulness to the user's query. We don't design our ranking systems or AI models to favor any specific site's interests, and we [never accept payment](https://www.google.com/search/howsearchworks/our-approach/honest-results/) to rank web pages higher in organic search results. Every part of our system is guided by three principles. [Read our ranking principles](http://developers.google.com/search/docs/ranking/principles-for-ranking-results.md.txt)
 -
 
   #### Users come first
@@ -22,15 +22,15 @@ We rank all types of results based on their usefulness to the user's query. We d
 
 ## Stay informed and submit feedback
 
-[![](http://developers.google.com/static/search/docs/ranking/images/ranking-hub-updates.png)](http://developers.google.com/search/docs/ranking/stay-informed)
+[![](http://developers.google.com/static/search/docs/ranking/images/ranking-hub-updates.png)](http://developers.google.com/search/docs/ranking/stay-informed.md.txt)
 
-### [Stay informed on upcoming changes](http://developers.google.com/search/docs/ranking/stay-informed)
+### [Stay informed on upcoming changes](http://developers.google.com/search/docs/ranking/stay-informed.md.txt)
 
-To give site owners predictability and time to prepare, we publish advance notice of actionable policy changes and significant ranking updates on the Google Search Status Dashboard. [Stay informed](http://developers.google.com/search/docs/ranking/stay-informed) [![](http://developers.google.com/static/search/docs/ranking/images/ranking-hub-feedback.png)](http://developers.google.com/search/docs/ranking/submit-feedback)
+To give site owners predictability and time to prepare, we publish advance notice of actionable policy changes and significant ranking updates on the Google Search Status Dashboard. [Stay informed](http://developers.google.com/search/docs/ranking/stay-informed.md.txt) [![](http://developers.google.com/static/search/docs/ranking/images/ranking-hub-feedback.png)](http://developers.google.com/search/docs/ranking/submit-feedback.md.txt)
 
-### [Submit feedback on ranking](http://developers.google.com/search/docs/ranking/submit-feedback)
+### [Submit feedback on ranking](http://developers.google.com/search/docs/ranking/submit-feedback.md.txt)
 
-We provide various mechanisms for publishers to submit feedback about ranking updates in Google Search or request dispute resolution. [Submit ranking feedback](http://developers.google.com/search/docs/ranking/submit-feedback) [![](http://developers.google.com/static/search/docs/ranking/images/ranking-hub-how.png)](https://www.google.com/search/howsearchworks/how-search-works/ranking-results/)
+We provide various mechanisms for publishers to submit feedback about ranking updates in Google Search or request dispute resolution. [Submit ranking feedback](http://developers.google.com/search/docs/ranking/submit-feedback.md.txt) [![](http://developers.google.com/static/search/docs/ranking/images/ranking-hub-how.png)](https://www.google.com/search/howsearchworks/how-search-works/ranking-results/)
 
 ### [Learn how ranking works](https://www.google.com/search/howsearchworks/how-search-works/ranking-results/)
 
@@ -52,8 +52,10 @@ Ask questions and get help from other site owners, publishers, and Google Produc
 
 
 If you have feedback on these resources on ranking, you can let us know by clicking the
-Send Feedback button on a given page. Your feedback helps make Google Search Central
-resources better.
+Send Feedback button on a given page. We review submissions in aggregate to find gaps,
+unclear explanations, and common questions, so we can make Google Search Central
+resources better for everyone. Submitting feedback doesn't result in changes to how
+individual sites or URLs rank in Google Search.
 
 
-<button class="button google-feedback" data-p="103417" data-b="Search Docs" data-context="DevSite feedback link"> Send us feedback </button>
+<button class="button"> Send us feedback </button>

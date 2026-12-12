@@ -1,11 +1,10 @@
-# docs-appearance (37 pages)
+# docs-appearance (36 pages)
 
 Paths are under `references/sources/google-search/`.
 
 - Overview of Search appearance topics — `search/docs/appearance.md` (~1674)
 - Ad Networks &amp; Translation Search Features — `search/docs/appearance/ad-network-and-translation.md` (~1397)
 - Aggregator feature in Google Search — `search/docs/appearance/aggregator-feature.md` (~1923)
-- Regional differences in Search experience — `search/docs/appearance/aggregator-features.md` (~1317)
 - Interstitials and dialogs — `search/docs/appearance/avoid-intrusive-interstitials.md` (~1131)
 - Understanding Core Web Vitals and Google search results — `search/docs/appearance/core-web-vitals.md` (~592)
 - Ecosystem carousel in Google Search — `search/docs/appearance/ecosystem-carousel.md` (~657)
@@ -19,11 +18,11 @@ Paths are under `references/sources/google-search/`.
 - Get on Discover — `search/docs/appearance/google-discover.md` (~1925)
 - Image SEO Best Practices — `search/docs/appearance/google-images.md` (~3894)
 - Job sites: aggregator carousel and refinement chip — `search/docs/appearance/job-sites.md` (~403)
+- Regional differences in Search experience — `search/docs/appearance/overview-regional-differences.md` (~1542)
 - Package tracking Early Adopters Program — `search/docs/appearance/package-tracking.md` (~718)
 - Understanding page experience in Google Search results — `search/docs/appearance/page-experience.md` (~1186)
 - Places sites: aggregator carousel and refinement chip — `search/docs/appearance/places-sites.md` (~364)
 - Add a Byline Date to Google Search Results — `search/docs/appearance/publication-dates.md` (~1260)
-- Google Search's Reviews System — `search/docs/appearance/reviews-system.md` (~675)
 - Add a Search Profile Badge to Your Website — `search/docs/appearance/search-profiles.md` (~897)
 - Site Names in Google Search — `search/docs/appearance/site-names.md` (~4039)
 - Learn About What Sitelinks Are — `search/docs/appearance/sitelinks.md` (~464)

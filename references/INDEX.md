@@ -33,13 +33,14 @@ Each file holds the full page-by-page notes for one topic. Open only the files a
 - `references/03-spam-policies-penalties/complete-list-of-manual-actions.md` — Complete list of manual actions
 - `references/03-spam-policies-penalties/content-policies-for-google-search.md` — Content policies for Google Search (support.google.com/websearch/answer/10622781)
 - `references/03-spam-policies-penalties/discover-content-policies.md` — Discover content policies (9982767)
-- `references/03-spam-policies-penalties/how-google-detects-spam.md` — How Google detects spam (How Search Works page, webspam reports 2015–2022)
+- `references/03-spam-policies-penalties/how-google-detects-spam.md` — How Google detects spam (How Search Works page, webspam reports 2015–2022, blog.google spam posts 2017–2026)
+- `references/03-spam-policies-penalties/spam-sources-link-map.md` — Link map: every link on the spam source pages (depth 1 and 2) and where the skill covers it
 - `references/03-spam-policies-penalties/malware-unwanted-software.md` — Malware & unwanted software
 - `references/03-spam-policies-penalties/manual-actions-general.md` — Manual actions — general
 - `references/03-spam-policies-penalties/prevent-malware-infection.md` — Prevent malware infection
 - `references/03-spam-policies-penalties/prevent-user-generated-spam-abuse.md` — Prevent user-generated spam / abuse
 - `references/03-spam-policies-penalties/safe-browsing-repeat-offenders.md` — Safe Browsing Repeat Offenders
-- `references/03-spam-policies-penalties/search-quality-rater-guidelines-relevant-to-ai-demotion.md` — Search Quality Rater Guidelines (Sept 11, 2025) — relevant to AI & demotion
+- `references/03-spam-policies-penalties/search-quality-rater-guidelines-relevant-to-ai-demotion.md` — Search Quality Rater Guidelines (Dec 10, 2026; Sept 11, 2025 notes) — relevant to AI & demotion
 - `references/03-spam-policies-penalties/security-issues-report.md` — Security Issues report (9044101)
 - `references/03-spam-policies-penalties/social-engineering.md` — Social engineering (phishing, deceptive sites)
 - `references/03-spam-policies-penalties/spam-policies.md` — Spam policies (full list)
@@ -194,6 +195,7 @@ Each file holds the full page-by-page notes for one topic. Open only the files a
 - `references/09-monitoring-debugging/debugging-search-traffic-drops.md` — Debugging Search traffic drops
 - `references/09-monitoring-debugging/google-trends-for-seo.md` — Google Trends for SEO
 - `references/09-monitoring-debugging/identify-google-search-traffic.md` — Identify Google Search traffic (Referer)
+- `references/09-monitoring-debugging/search-console-api.md` — Search Console API: Search Analytics, URL Inspection, Sites, Sitemaps, quotas; using them for a drop
 - `references/09-monitoring-debugging/search-console-getting-started.md` — Search Console getting started
 - `references/09-monitoring-debugging/search-console-google-analytics.md` — Search Console + Google Analytics
 - `references/09-monitoring-debugging/search-operators-for-debugging.md` — Search operators for debugging

@@ -73,7 +73,7 @@ When building a site with AI, pass the launch gate in that file (§20.6) before 
 | AI-generated content, AI controls, AI agents, GEO/AEO | `17-generative-ai-playbook.md` | `docs-fundamentals.md`, `crawling.md` |
 | Rules found only in blog posts and the changelog, update timeline | `18-blog-and-changelog-rules.md` | `blog-<year>.md`, `search-updates.md` |
 | Limits and numbers | `19-key-numbers.md` | |
-| Search APIs (Indexing API, Search Console API) | | `search-apis.md` |
+| Search APIs (Indexing API, Search Console API: Search Analytics, URL Inspection, Sites, Sitemaps) | | `search-apis.md`, `search-console-api.md`; note `references/09-monitoring-debugging/search-console-api.md` |
 | Lighthouse SEO audits, Core Web Vitals, field data | | `chrome-lighthouse.md`, `chrome-crux.md`, `web-dev.md` |
 | Building pages the modern way (HTML, CSS, forms, performance, accessibility, WebMCP for agents) | | `chrome-mwg-*.md` |
 
