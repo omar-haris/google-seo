@@ -26,6 +26,7 @@
   - It supports HTTP/1.1 and HTTP/2. HTTP/2 gives no ranking boost; respond with 421 to opt out.
   - It supports gzip, deflate and br compression.
   - It supports ETag/If-None-Match (preferred) and Last-Modified/If-Modified-Since. You can return 304 to any Googlebot request when nothing has changed.
+  - Check what actually reaches the crawler, not only what the origin sends: `curl -sI <url>` for an `ETag`/`Last-Modified`, then repeat with `-H 'If-None-Match: <etag>'` and expect 304. Pages rendered per request (cookies or session read in a shared layout) send `no-store` and no validator at all. A CDN feature that rewrites HTML on the way out can also drop the origin's ETag (our audit, Dec 2026: Cloudflare "Automatic HTTPS Rewrites" and "Replace insecure JavaScript libraries"). That is CDN behaviour, not a Google statement; turn such rewrites off when the origin already serves clean HTTPS HTML.
   - It crawls mostly from US IPs with no Accept-Language header, and uses Pacific Time.
   - It averages at most about one request every few seconds per site.
 - Googlebot **declines permission prompts** (camera, location and so on). It doesn't keep cookies, localStorage or sessionStorage between page loads. It needs HTTP for content, not WebSockets or WebRTC. It doesn't click, scroll or type.
