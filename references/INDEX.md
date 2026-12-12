@@ -195,7 +195,7 @@ Each file holds the full page-by-page notes for one topic. Open only the files a
 - `references/09-monitoring-debugging/debugging-search-traffic-drops.md` — Debugging Search traffic drops
 - `references/09-monitoring-debugging/google-trends-for-seo.md` — Google Trends for SEO
 - `references/09-monitoring-debugging/identify-google-search-traffic.md` — Identify Google Search traffic (Referer)
-- `references/09-monitoring-debugging/search-console-api.md` — Search Console API: Search Analytics, URL Inspection, Sites, Sitemaps, quotas; using them for a drop
+- `references/09-monitoring-debugging/search-console-api.md` — Search Console API: Search Analytics, URL Inspection, Sites, Sitemaps, quotas; using them for a drop; service-account access and its 403s; why Google Analytics cannot replace it
 - `references/09-monitoring-debugging/search-console-getting-started.md` — Search Console getting started
 - `references/09-monitoring-debugging/search-console-google-analytics.md` — Search Console + Google Analytics
 - `references/09-monitoring-debugging/search-operators-for-debugging.md` — Search operators for debugging

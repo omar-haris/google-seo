@@ -121,10 +121,15 @@ lost a search feature; fewer or worse sites link to you; a ranking or reporting 
    site is indexed but missing even for its own name, suspect a site-level spam or quality judgement. If it ranks for
    its name but for nothing else, suspect page-level quality or relevance. Where Search Console has the branded
    queries filter (from 21 Feb 2026, enough volume only), compare branded and non-branded impressions before and after.
-7. **Content audit** against the spam policies and the patterns in 20.5, page type by page type. Check for copying the
+7. **Footprint.** Before reading pages, measure what the site asks Google to index: count the sitemap URLs by page
+   type and language, multiply by the hreflang alternates, and compare with how many pages have something of their
+   own (own text, reviews, photos, prices, real demand). `python3 scripts/sitemap_inventory.py <site> --max-files 10
+   --check 20` does the counting. Millions of indexable pages and a few hundred with anything of their own is the
+   pattern in 20.4c.
+8. **Content audit** against the spam policies and the patterns in 20.5, page type by page type. Check for copying the
    way raters do: paste a few sentences from each page type into Google, with and without quotes. If the same text, or
    a light rewrite of it, is on other sites, the page adds nothing.
-8. **Decide.** Technical → fix and ask for a recrawl. Manual action → fix every page, then a reconsideration request.
+9. **Decide.** Technical → fix and ask for a recrawl. Manual action → fix every page, then a reconsideration request.
    Algorithmic spam → remove or rework the violating content, then wait months. Core → improve the whole site.
    There is **no reconsideration request for an algorithmic drop**: nothing exists to reconsider.
 
@@ -146,6 +151,38 @@ at once; (2) traffic for weeks, then a one-day fall, often on the day a spam upd
 indexed but missing even for the brand name; (4) after the fall, every recrawled page moves to "Crawled – currently
 not indexed". Signatures 1–4 together point to a site-wide spam or quality judgement, not a technical fault.
 
+### 20.4c Feed-built sites (our own audit, Dec 2026)
+This is **our own audit of one site, not a Google statement**. The site is not named. It is here because it matches
+Google's policy wording almost word for word.
+
+A hotel booking site built on one supplier's API, launched October 2026. It had traffic for about a month, then
+lost most of its impressions while the site still "worked". What the audit found:
+- The sitemaps listed ~3.06 million URLs. ~2.9 million were stay pages whose main text was the supplier feed: the
+  same description every other reseller of that supplier shows. Through hreflang, each was also indexable in 35
+  more languages: ~105 million URLs.
+- ~150,000 city pages, indexed from one stay up (53,000 cities had one stay); paginated A–Z "all hotels" name
+  directories; flight route pages with no fares.
+- No own reviews and no completed bookings: nothing on a page that the supplier's other resellers do not show too.
+- Sitemap `lastmod` came from a database row timestamp that moved on every sync: ~73% of one file's values were
+  in the last 14 days.
+
+The Google wording it matches (`docs/essentials/spam-policies.md`): **scaled content abuse**, "Scraping feeds, search
+results, or other content to generate many pages (including through automated transformations like synonymizing,
+translating, or other obfuscation techniques), where little value is provided to users"; and **thin affiliation**,
+pages "part of a program that distributes its content across a network of affiliates without providing additional
+value", with "the same or similar content replicated within the same site or across multiple domains or languages".
+
+**Signatures:** (1) footprint ≫ own content: millions of indexable pages, almost none with anything the feed does not
+give everyone; (2) translations multiply it, every page × every language; (3) thin place and list pages: a city
+page for one stay, A–Z directories, routes with no prices; (4) churned `lastmod`: most values recent on a site
+whose content did not change. `scripts/sitemap_inventory.py` measures 1, 2 and 4.
+
+**Fix chosen: tiered indexing.** Index only the items that have something of their own or clear search demand, in
+one language. Set the rest to `noindex, follow`: still bookable and linked, but out of the sitemaps and out of
+IndexNow. A city page is indexable only above a minimum number of listed stays. `lastmod` changes only when the main
+content changes; otherwise leave it out (`build-sitemap.md`: Google uses it only if it is "consistently and
+verifiably" accurate). Recovery, if it comes, takes months (20.7).
+
 ### 20.5 Patterns in AI-built sites that match the spam policies
 These are the shapes the policies and rater guidelines name. They are easy to produce by accident when an AI agent
 builds a whole site at once.
@@ -153,6 +190,7 @@ builds a whole site at once.
 | Pattern | Policy or system | Fix |
 |---|---|---|
 | Hundreds of pages at launch from one template with one word changed (cities, "best X for Y", glossaries, comparisons, tool pages) | Scaled content abuse ("pages that pretend to have answers to popular searches but fail to deliver helpful content", March 2024), doorway abuse, core ranking ("sites created primarily to match very specific search queries") | Keep only pages that give something unique. Merge, noindex or remove the rest |
+| Pages built from a supplier, affiliate or partner feed (hotels, products, jobs, listings, flights), multiplied by every language | Scaled content abuse ("Scraping feeds … including through automated transformations like … translating … where little value is provided to users"), thin affiliation ("the same or similar content replicated within the same site or across multiple domains or languages") | Tiered indexing (20.4c): index only items with their own value or clear demand, in one language; the rest `noindex, follow`, kept bookable and linked, out of sitemaps and IndexNow; place pages only above a minimum number of items; `lastmod` only on a real content change |
 | "Last updated" dates bumped, or pages re-dated, with no real change | Rater guidelines Dec 2026 §9.4: fake dates rated Low or Lowest | Change the date only when the content really changes |
 | Rewrites or summaries of top-ranking pages with nothing new | Scaled content abuse, scraping. Raters: Lowest when "all or almost all" main content is AI-generated with little effort | Add first-hand data, tests, original photos, real expertise |
 | Several of your own sites built from the same template and text, linking to each other | "Creating multiple sites with the intent of hiding the scaled nature of the content", link schemes (excessive cross-linking) | One strong site per subject. No network of linked sites |

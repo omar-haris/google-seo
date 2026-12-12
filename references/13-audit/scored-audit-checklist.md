@@ -25,7 +25,7 @@ Use this table for every audit. Give each check **Pass / Fail / N/A**, then repo
 | B4 | Indexing | Canonical not changed by JavaScript (same as HTML or only set by JS) | JS canonical guidance (Dec 2025) | Compare raw vs rendered HTML | Medium |
 | B5 | Indexing | One preferred host: HTTPS enforced (301 + HSTS), www/non-www consolidated | Canonicalization; HTTPS | curl all variants | High |
 | B6 | Indexing | Duplicates consolidated (parameters, print versions, staging) via 301 or rel=canonical — not robots.txt/noindex | Duplicate URLs | Page Indexing > Duplicate reasons | Medium |
-| B7 | Indexing | XML sitemap: only canonical, 200, indexable URLs; ≤50k URLs/50 MB; accurate lastmod; submitted and in robots.txt | Sitemaps | Sitemaps report: success, discovered URLs | High |
+| B7 | Indexing | XML sitemap: only canonical, 200, indexable URLs; ≤50k URLs/50 MB; lastmod only when the main content changes (a sync timestamp is not a lastmod); submitted and in robots.txt | Sitemaps | Sitemaps report: success, discovered URLs; `scripts/sitemap_inventory.py --check 20` (lastmod spread, noindex and canonical of a sample) | High |
 | B8 | Indexing | Page Indexing report reviewed: 'Crawled/Discovered – not indexed', duplicates, blocked, soft 404 explained | Page Indexing report | Search Console | High |
 | B9 | Indexing | Mobile version has same content, headings, links, structured data, metadata, images and alt text as desktop | Mobile-first indexing | Mobile URL Inspection; compare | Critical |
 | B10 | Indexing | Private/test/staging content protected by login or noindex (not only robots.txt) | Block indexing; robots.txt | site: search; URL Inspection | High |
@@ -36,7 +36,7 @@ Use this table for every audit. Give each check **Pass / Fail / N/A**, then repo
 | C3 | Spam policies | No hidden text/links or keyword stuffing (white text, off-screen CSS, repeated terms, city lists) | Spam: hidden text, keyword stuffing | Ctrl+A, CSS review, content review | Critical |
 | C4 | Spam policies | No link schemes: no bought/sold/exchanged followed links; paid links rel=sponsored; UGC links rel=ugc | Spam: link spam | Links report; outbound link audit | Critical |
 | C5 | Spam policies | No doorway pages (near-identical city/keyword pages funnelling to one destination) | Spam: doorway abuse | Template/page similarity review | Critical |
-| C6 | Spam policies | No scaled content abuse: no mass pages (AI, human or mixed) made mainly to rank without added value | Spam: scaled content abuse | Content inventory: count, uniqueness, value | Critical |
+| C6 | Spam policies | No scaled content abuse: no mass pages (AI, human or mixed) made mainly to rank without added value | Spam: scaled content abuse | Content inventory: count, uniqueness, value; `scripts/sitemap_inventory.py` (URLs by page type × language vs pages with their own content) | Critical |
 | C7 | Spam policies | No scraped, spun, synonymised or auto-translated-without-review content | Spam: scraping; scaled content | Duplicate-content check vs web | Critical |
 | C8 | Spam policies | No site reputation abuse: third-party content not hosted to exploit the site's ranking signals (any first-party involvement) | Spam: site reputation abuse | Audit sponsored/partner/coupon/white-label sections | Critical |
 | C9 | Spam policies | No expired domain abuse (bought domain repurposed for low-value content) | Spam: expired domain abuse | Domain history (Archive), topic change | Critical |
